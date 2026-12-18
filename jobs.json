@@ -1,0 +1,4963 @@
+{
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
+  "jobs": [
+    {
+      "id": 1213601,
+      "title": "数字化工程师（新能源）(J10583)",
+      "company": "中国电建集团北京勘测设计研究院有限公司",
+      "brand": "中国电建",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231796509769733993",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "新能源科学与工程",
+        "电气工程及其自动化",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业要求：新能源科学与工程、电气工程及其自动化、计算机科学与技术、软件工程等；电气工程、新能源、自动化等相关专业研究生及以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "新能源运维方案编写",
+        "客户沟通与跨部门协作能力"
+      ],
+      "posted_at": "2026-12-17T02:10:43",
+      "first_seen_at": "2026-12-17T19:19:58.526257",
+      "last_seen_at": "2026-12-17T20:15:44.251229"
+    },
+    {
+      "id": 1213155,
+      "title": "智能航运岗",
+      "company": "上海泛亚航运有限公司",
+      "brand": "上海泛亚航运",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3sLQEppkFAo1AKa8Liki4Z.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231799353491068778",
+      "status": "open",
+      "cities": [
+        "天津",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输",
+        "航海技术",
+        "船舶与海洋工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "航海技术、交通运输、船舶与海洋工程、国际航运等相关专业者优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数字化、智能化工具学习与操作能力",
+        "智能航运系统",
+        "船舶调度管理平台",
+        "航运业务流程与法规",
+        "船舶运营",
+        "安全监管"
+      ],
+      "posted_at": "2026-12-16T16:00:00",
+      "first_seen_at": "2026-12-17T19:05:37.239927",
+      "last_seen_at": "2026-12-17T19:06:45.462717"
+    },
+    {
+      "id": 1211030,
+      "title": "数智化管培生(J14558)",
+      "company": "北京海纳川汽车部件股份有限公司",
+      "brand": "北京海纳川汽车部件",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231670203421820199",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "研究生及以上学历，计算机、电子信息、AI与大数据、人工智能等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 16000,
+      "salary_max": 17000,
+      "skills": [],
+      "posted_at": "2026-12-16T05:16:14",
+      "first_seen_at": "2026-12-16T19:01:15.525937",
+      "last_seen_at": "2026-12-17T19:01:15.110452"
+    },
+    {
+      "id": 1209274,
+      "title": "校招-四川省宜宾普拉斯包装材料有限公司-项目管理（智能制造）A000IM",
+      "company": "宜宾人才发展集团有限公司",
+      "brand": "宜宾人才发展集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231553822709843216",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-四川省宜宾普拉斯包装材料有限公司-项目管理（智能制造）A000IM",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "具有数字化、自动化或智能化项目建设相关经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流数字化系统的架构设计、系统集成、开发及实施流程",
+        "数字化项目的业务调研和解决方案编写",
+        "项目管理的专业知识",
+        "项目管理工具（如Teambition）的应用",
+        "项目管理能力",
+        "沟通协调能力",
+        "数字化项目的规划、设计和实施"
+      ],
+      "posted_at": "2026-12-15T10:00:00",
+      "first_seen_at": "2026-12-15T19:24:46.141030",
+      "last_seen_at": "2026-12-17T19:22:31.268164"
+    },
+    {
+      "id": 1210549,
+      "title": "平台建设运维岗位（海南）(J20916)",
+      "company": "通用技术集团国际控股有限公司",
+      "brand": "通用技术集团国际控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1t02qHSF8h3wsUze3BZoSU.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231532206340703528",
+      "status": "open",
+      "cities": [
+        "海口"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "海口"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027届海内外应届毕业生，其中国内院校须原则上于2027年6月30日前毕业并取得毕业证和学位证，境外院校须原则上于2027年8月30日前毕业并完成教育部留学服务中心学历认证；",
+      "major_requirement": "本科及以上学历，计算机、软件工程、信息技术等相关专业；",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数字化平台建设项目及软件开发生命周期",
+        "需求分析、系统设计、开发测试到上线运维的完整流程",
+        "编程语言（如Java、Python、Go、C++等）",
+        "国内外主流数据库",
+        "编写SQL查询语句的能力",
+        "项目沟通协调能力"
+      ],
+      "posted_at": "2026-12-15T06:25:11",
+      "first_seen_at": "2026-12-15T20:56:57.242570",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1209581,
+      "title": "系统开发工程师（需求分析）（2027校招）",
+      "company": "ICRD上海集成电路研发中心",
+      "brand": "ICRD上海集成电路研发中心",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/on5F32oTgPo3iUyrJ29amJa.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/icrd/126587#/job/dca6016b-268e-4b15-885a-8c2104aede40",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "系统开发工程师（需求分析）（2027校招）\n应届毕业生，硕士及以上学历，信息工业工程、自动化、计算机科学、软件工程、电子工程、机械工程（偏自动化方向）等相关专业背景。",
+      "major_requirement": "应届毕业生，硕士及以上学历，信息工业工程、自动化、计算机科学、软件工程、电子工程、机械工程（偏自动化方向）等相关专业背景。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15,
+      "salary_max": 22,
+      "skills": [
+        "技术文档撰写能力"
+      ],
+      "posted_at": "2026-12-15T05:23:57",
+      "first_seen_at": "2026-12-15T19:50:03.348822",
+      "last_seen_at": "2026-12-17T19:45:31.866802"
+    },
+    {
+      "id": 1210936,
+      "title": "管理培训生（项目管理方向）",
+      "company": "稳健医疗",
+      "brand": "稳健医疗",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gp5Ea4efjLt1SxTWv3OeXVo.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://winnermedical.zhiye.com/campus/detail?jobAdId=2df82f26-b22d-4fe1-bd8e-0db463e423fd",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "数据科学",
+        "计算机类",
+        "信息管理与信息系统",
+        "工商管理",
+        "财务管理",
+        "供应链管理",
+        "工业工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，信息管理与信息系统、工业工程、计算机、数据科学、供应链管理、工商管理、财务管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 12000,
+      "skills": [
+        "逻辑分析能力",
+        "Excel",
+        "飞书多维表格",
+        "数据整理与看板搭建"
+      ],
+      "posted_at": "2026-12-15T02:06:38",
+      "first_seen_at": "2026-12-15T22:27:37.167262",
+      "last_seen_at": "2026-12-17T22:21:15.472813"
+    },
+    {
+      "id": 1209687,
+      "title": "数智化管培生(J14558)",
+      "company": "北京海纳川汽车部件股份有限公司",
+      "brand": "北京海纳川汽车部件",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=c8f59686-40b4-4172-8ef9-1c5659492a6c",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "研究生及以上学历，计算机、电子信息、AI与大数据、人工智能等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 16000,
+      "salary_max": 17000,
+      "skills": [
+        "沟通技巧"
+      ],
+      "posted_at": "2026-12-15T01:31:33",
+      "first_seen_at": "2026-12-15T20:05:26.028227",
+      "last_seen_at": "2026-12-17T19:46:44.103290"
+    },
+    {
+      "id": 1206204,
+      "title": "项目管理专员",
+      "company": "中国有研",
+      "brand": "中国有研",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://hrcloud.grinm.com/recruit#/portal_job_detail?id=25981",
+      "status": "open",
+      "cities": [
+        "德州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "德州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "项目推进流程",
+        "计划制定",
+        "进度管控",
+        "风险排查",
+        "数据整理",
+        "文书撰写",
+        "沟通协调能力",
+        "统筹思维"
+      ],
+      "posted_at": "2026-12-14T07:14:00",
+      "first_seen_at": "2026-12-14T19:01:55.158956",
+      "last_seen_at": "2026-12-17T19:01:59.253071"
+    },
+    {
+      "id": 1206321,
+      "title": "项目管理员(J15573)",
+      "company": "重庆红宇摩擦制品有限公司",
+      "brand": "重庆红宇摩擦制品",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231379557783962906",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械设计制造及其自动化"
+      ],
+      "graduation_requirement": "工作年限：应届生",
+      "major_requirement": "有从事机械设计类相关学习及工作经验。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "专业英语六级(TEM-6)",
+        "英文阅读与写作能力",
+        "Office办公软件",
+        "Excel数据处理",
+        "PPT汇报资料制作",
+        "机械设计类相关学习及工作经验"
+      ],
+      "posted_at": "2026-12-14T05:08:45",
+      "first_seen_at": "2026-12-14T19:07:33.827911",
+      "last_seen_at": "2026-12-17T19:06:58.521961"
+    },
+    {
+      "id": 1206187,
+      "title": "服务交付工程师",
+      "company": "浪潮",
+      "brand": "浪潮",
+      "company_logo_url": "https://inspur.com/uiFramework/images/huilan.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://inspur.hcmcloud.cn/recruit#/portal_job_detail?id=_HB5_NjE4MjM%3D",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "通信工程",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机、网络、通信相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "外语听说读写能力"
+      ],
+      "posted_at": "2026-12-14T03:56:00",
+      "first_seen_at": "2026-12-14T19:00:59.616549",
+      "last_seen_at": "2026-12-17T19:01:03.020806"
+    },
+    {
+      "id": 1206843,
+      "title": "数字化工程师（新能源）(J10583)",
+      "company": "中国电建集团北京勘测设计研究院有限公司",
+      "brand": "中国电建",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231362191536686363",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "新能源科学与工程",
+        "电气工程及其自动化",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "【学历及专业要求】学历要求：研究生；专业要求：新能源科学与工程、电气工程及其自动化、计算机科学与技术、软件工程等\n电气工程、新能源、自动化等相关专业研究生及以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "新能源运维方案编写",
+        "客户沟通与跨部门协作能力"
+      ],
+      "posted_at": "2026-12-14T02:16:45",
+      "first_seen_at": "2026-12-14T19:24:58.694228",
+      "last_seen_at": "2026-12-17T19:24:20.160974"
+    },
+    {
+      "id": 1207144,
+      "title": "广西遥感空间信息科技有限公司技术研发岗",
+      "company": "广西数据集团有限公司",
+      "brand": "广西数据集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1G9Yoc3GRjmk4EMCVB1M4vLL.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9320353&jobid=171856390",
+      "status": "open",
+      "cities": [
+        "南宁"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "南宁"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息工程",
+        "通信工程",
+        "人工智能",
+        "计算机科学与技术",
+        "软件工程",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": "经验要求：在校生/应届生",
+      "major_requirement": "计算机科学与技术、电子信息工程、软件工程、信息系统、数据科学与大数据技术、通信工程、人工智能、云计算与大数据技术等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 180000,
+      "salary_max": 250000,
+      "skills": [
+        "深度学习框架（如TensorFlow、PyTorch等）",
+        "模型评估和调优技术",
+        "AI生成模型框架，包括GAN、VAE、VQGAN/Diffusion等",
+        "Pytorch",
+        "Huggingface Transformer",
+        "deepspeed",
+        "数据处理和分析技能",
+        "处理和分析大规模的文本/视觉数据集",
+        "团队合作和沟通能力",
+        "快速学习和解决问题的能力"
+      ],
+      "posted_at": "2026-12-14T00:00:00",
+      "first_seen_at": "2026-12-14T19:56:44.249740",
+      "last_seen_at": "2026-12-14T19:58:19.654349"
+    },
+    {
+      "id": 1205845,
+      "title": "27届秋招 技术项目管理工程师",
+      "company": "新能德",
+      "brand": "新能德",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://nvtpower.zhiye.com/campus/detail?jobAdId=d3bfce9f-2b2a-476c-a76b-57b6a621defe",
+      "status": "open",
+      "cities": [
+        "东莞"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "东莞"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "硬件项目经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "27届秋招 技术项目管理工程师",
+      "major_requirement": "本科及以上学历，机械、电子、自动化、计算机等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 180000,
+      "salary_max": 300000,
+      "skills": [
+        "项目管理",
+        "自动化设计",
+        "BOM管理",
+        "ERP系统",
+        "英语雅思7.5分以上",
+        "听说读写熟练"
+      ],
+      "posted_at": "2026-12-11T11:11:10",
+      "first_seen_at": "2026-12-12T04:45:58.374849",
+      "last_seen_at": "2026-12-17T21:58:45.839646"
+    },
+    {
+      "id": 1205846,
+      "title": "27届秋招 商务项目管理工程师",
+      "company": "新能德",
+      "brand": "新能德",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://nvtpower.zhiye.com/campus/detail?jobAdId=25db0f92-6894-4747-a9f7-772469673797",
+      "status": "open",
+      "cities": [
+        "东莞"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "东莞"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "电气类",
+        "通信工程",
+        "自动化"
+      ],
+      "graduation_requirement": "27届秋招",
+      "major_requirement": "专业要求：电子、机械、自动化、通信工程、电气等相关理工科专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语雅思7.5分以上",
+        "英语听说读写熟练，可作为工作语言"
+      ],
+      "posted_at": "2026-12-11T11:08:24",
+      "first_seen_at": "2026-12-12T04:45:58.374849",
+      "last_seen_at": "2026-12-17T21:58:45.839646"
+    },
+    {
+      "id": 1205512,
+      "title": "2027校招-系统/软件质量工程师",
+      "company": "法雷奥动力系统（南京）有限公司",
+      "brand": "法雷奥动力系统",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xiQpI2FgbJM18l2ceG0S8t.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=7227",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息工程",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027校招-系统/软件质量工程师\n2027届本科及以上学历，软件工程、计算机科学与技术、车辆工程、自动化、电子信息工程等相关专业。",
+      "major_requirement": "2027届本科及以上学历，软件工程、计算机科学与技术、车辆工程、自动化、电子信息工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软件工程基础知识",
+        "软件开发生命周期（SDLC）",
+        "V 模型",
+        "敏捷开发（Agile/Scrum）基本概念",
+        "Excel（数据透视表、基础函数）",
+        "PPT",
+        "研发管理工具（如 Jira、Git、SVN）",
+        "主流大模型（如 DeepSeek、ChatGPT、Claude 等）",
+        "逻辑分析能力",
+        "文档撰写能力",
+        "英语读写能力"
+      ],
+      "posted_at": "2026-12-11T09:33:00",
+      "first_seen_at": "2026-12-11T21:27:58.205440",
+      "last_seen_at": "2026-12-17T21:04:23.916964"
+    },
+    {
+      "id": 1203795,
+      "title": "项目管理专业师(J16817)",
+      "company": "国轩高科",
+      "brand": "国轩高科",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42SP0r2dnamb1XOZ9q1lFiHp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://gotion.zhiye.com/campus/detail?jobAdId=38130575-6d61-486d-8654-f0e0c2bbe80b",
+      "status": "open",
+      "cities": [
+        "合肥",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编制项目计划",
+        "跟踪管控进度",
+        "识别风险",
+        "跨部门沟通",
+        "冲突协调"
+      ],
+      "posted_at": "2026-12-11T01:57:38",
+      "first_seen_at": "2026-12-11T17:42:57.532391",
+      "last_seen_at": "2026-12-17T20:40:20.007362"
+    },
+    {
+      "id": 1204019,
+      "title": "管培生 - 技术项目管理 （芜湖）（南京）",
+      "company": "欧摩威投资（中国）有限公司",
+      "brand": "欧摩威投资",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1nzuafUmPwy3qJCi1MWB4Z.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8971197&jobid=173622344",
+      "status": "open",
+      "cities": [
+        "芜湖",
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "芜湖"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Master degree in Electronic Engineering, Software, Mechanical, intelligent engineering.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无需经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 11000,
+      "skills": [
+        "English skills"
+      ],
+      "posted_at": "2026-12-11T00:00:00",
+      "first_seen_at": "2026-12-11T19:08:01.218692",
+      "last_seen_at": "2026-12-14T19:34:59.881746"
+    },
+    {
+      "id": 1201696,
+      "title": "JMP-Strategic Project Manager（HC）",
+      "company": "博世中国",
+      "brand": "博世",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/142589#/job/1a044ae2-bc5b-4f8f-af82-1269a2979d6a",
+      "status": "open",
+      "cities": [
+        "上海",
+        "芜湖",
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "芜湖"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 3,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生：在读研究生或研究生刚毕业，必须拥有涉及协调沟通的实习经历、学习能力强、善于表达和沟通，能够接受 2027 年 Q1 提前到岗实习；",
+      "major_requirement": "硕士学历，理工科优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "0–3 years of professional experience",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "core project management methodologies",
+        "engineering drawings and technical specifications",
+        "production, quality assurance, laboratory operations, and supply chain fundamentals",
+        "cross-functional coordination and communication",
+        "risk registers and action item tracking",
+        "structured thinking",
+        "strategic awareness",
+        "cross-cultural communication",
+        "collaboration across functions, regions, and cultures",
+        "English and Mandarin Chinese, both written and oral"
+      ],
+      "posted_at": "2026-12-10T05:24:37",
+      "first_seen_at": "2026-12-10T19:09:24.406395",
+      "last_seen_at": "2026-12-17T19:09:45.364846"
+    },
+    {
+      "id": 1201831,
+      "title": "2027届-项目管理工程师",
+      "company": "深圳麦格米特电气股份有限公司",
+      "brand": "深圳麦格米特电气",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2s4AWK3UI2sh3nOlvlI3rYZ.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://megmeet.hotjob.cn/wt/Megmeet/web/index?brandCode=1&recruitType=1#postId=433102",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届-项目管理工程师",
+      "major_requirement": "本科及以上学历，理工科专业背景",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "多项目的管理能力"
+      ],
+      "posted_at": "2026-12-10T02:38:49",
+      "first_seen_at": "2026-12-10T19:18:14.813804",
+      "last_seen_at": "2026-12-17T19:12:25.912996"
+    },
+    {
+      "id": 1201701,
+      "title": "项目管理",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=204300884920763288",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "工程管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，电气工程、新能源、工程管理等相关专业，具备扎实的专业基础知识",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件",
+        "Project等项目管理工具",
+        "文档编写能力"
+      ],
+      "posted_at": "2026-12-09T16:00:00",
+      "first_seen_at": "2026-12-10T19:11:15.895307",
+      "last_seen_at": "2026-12-17T19:08:45.306771"
+    },
+    {
+      "id": 1200588,
+      "title": "校招生（数智化项目方向）",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=57e7378dadff35b2a6db948b38b8c847",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "会计学",
+        "财务管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "具备一定的财务会计学基础优先；财务管理、会计、智能财务、软件信息、大数据与人工智能等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T04:06:58",
+      "first_seen_at": "2026-12-09T20:46:31.071722",
+      "last_seen_at": "2026-12-17T20:56:20.353850"
+    },
+    {
+      "id": 1201148,
+      "title": "JMP_ Strategic Project Manager (Dragon Project)",
+      "company": "博世（中国）投资有限公司",
+      "brand": "博世",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/150946#/job/7bf95de5-3817-42b7-b592-ff8460911ce0",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 3,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "候选人面向应届生（需具备较为丰富的跨国企业实习经历）及有工作经验人士；有经验的候选人须具备大型跨国外企项目管理及跨文化协同经验。\n应届生：在读研究生或研究生刚毕业，必须拥有涉及协调沟通的实习经历、学习能力强、善于表达和沟通，能够接受 2027 年 Q1 提前到岗实习；",
+      "major_requirement": "硕士学历，理工科优先；0–3 年工作经验：",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "0–3 年工作经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "项目管理基础方法",
+        "工程图纸与技术规范",
+        "生产、质量、实验室、供应链基础业务逻辑",
+        "跨文化、跨部门沟通协调能力",
+        "中英文口语及书面沟通",
+        "风险台账与行动项跟踪表"
+      ],
+      "posted_at": "2026-12-09T03:41:48",
+      "first_seen_at": "2026-12-09T21:29:13.567691",
+      "last_seen_at": "2026-12-17T20:35:47.671112"
+    },
+    {
+      "id": 1199296,
+      "title": "实施工程师-2027校园招聘(J10270)",
+      "company": "北京神舟航天软件技术股份有限公司",
+      "brand": "北京神舟航天软件技术",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230536329874637743",
+      "status": "open",
+      "cities": [
+        "北京",
+        "成都",
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        },
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "机械工程",
+        "人工智能",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "实施工程师-2027校园招聘(J10270)\n2027年应届毕业生、留学生，硕士及以上学历；",
+      "major_requirement": "人工智能、计算机、软件工程、机械工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 18000,
+      "skills": [
+        "常见数据库，如Oracle、SQL Server、MySql",
+        "基本SQL语句",
+        "SAS、SPSS、R、Python、spark等数据挖掘和统计分析工具或语言"
+      ],
+      "posted_at": "2026-12-08T09:31:56",
+      "first_seen_at": "2026-12-09T19:29:43.275539",
+      "last_seen_at": "2026-12-17T19:21:23.406983"
+    },
+    {
+      "id": 1196794,
+      "title": "产品支持工程师",
+      "company": "新中大",
+      "brand": "新中大",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/newgrand/151701#/job/22a549c4-293c-4d47-963e-8bd8d47d1d3c",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "土木工程",
+        "工程管理",
+        "工程造价"
+      ],
+      "graduation_requirement": "2027届应届毕业生，硕士学历，工程类相关专业（工程造价、工程管理、土木工程等优先）；",
+      "major_requirement": "工程类相关专业（工程造价、工程管理、土木工程等优先）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "工程造价相关专业知识",
+        "成本测算",
+        "工程算量",
+        "沟通协调能力",
+        "问题分析能力"
+      ],
+      "posted_at": "2026-12-08T08:12:38",
+      "first_seen_at": "2026-12-08T19:23:10.989609",
+      "last_seen_at": "2026-12-17T20:04:45.954004"
+    },
+    {
+      "id": 1200807,
+      "title": "人工智能项目推进岗(J31710)",
+      "company": "中国原子能科学研究院",
+      "brand": "中国原子能科学研究院",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=539e8d78-32de-4155-b2f9-1312915aaaa7",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "人工智能",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，计算机科学与技术、软件工程、人工智能、自动化、通信工程、电子信息、仪控等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI主流技术方向的基本原理与应用场景",
+        "AI需求转化能力",
+        "大模型算力架构选型与适配需求"
+      ],
+      "posted_at": "2026-12-08T06:54:58",
+      "first_seen_at": "2026-12-09T21:04:57.290131",
+      "last_seen_at": "2026-12-17T20:06:42.486005"
+    },
+    {
+      "id": 1199715,
+      "title": "FDE-现场解决方案工程师（2027届校招）(J13873)",
+      "company": "深圳市智显机器人科技有限公司",
+      "brand": "深圳市智显机器人科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://unilumin.zhiye.com/campus/detail?jobAdId=952045b2-9bbc-49af-a265-6b6d265879b5",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "通信工程",
+        "计算机类"
+      ],
+      "graduation_requirement": "FDE-现场解决方案工程师（2027届校招）(J13873)",
+      "major_requirement": "全日制本科及以上学历，计算机、电子、通信相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Linux",
+        "网络",
+        "Docker",
+        "问题排查",
+        "Python",
+        "JavaScript",
+        "Codex、Claude Code 等工具",
+        "API",
+        "知识库",
+        "Agent",
+        "大模型应用",
+        "LED 显示及音视频链路",
+        "发送卡",
+        "接收卡",
+        "拼接器",
+        "视频处理器",
+        "常见信号接口"
+      ],
+      "posted_at": "2026-12-08T06:25:47",
+      "first_seen_at": "2026-12-09T19:47:12.856151",
+      "last_seen_at": "2026-12-17T22:12:22.587921"
+    },
+    {
+      "id": 1198142,
+      "title": "产品研发助理工程师",
+      "company": "广州储能集团有限公司",
+      "brand": "广州储能集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1RVhsH2QjqkJ2YM54l11EpAL.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230501357080019887",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 13000,
+      "skills": [],
+      "posted_at": "2026-12-08T04:00:00",
+      "first_seen_at": "2026-12-08T20:31:27.145959",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1197939,
+      "title": "初级系统分析师",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=8a6006616a54319182018902343ef2a0",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": 2,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融科技",
+        "数据科学",
+        "计算机科学与技术",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本科及以上学历，计算机科学、软件工程、金融科技、信息管理、数据科学等相关专业，2025–2027届应届毕业生，或2年以内低经验求职者。",
+      "major_requirement": "本科及以上学历，计算机科学、软件工程、金融科技、信息管理、数据科学等相关专业，2025–2027届应届毕业生，或2年以内低经验求职者。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "2025–2027届应届毕业生，或2年以内低经验求职者",
+      "graduation_years": [
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础软件开发生命周期",
+        "系统需求分析",
+        "IT项目交付",
+        "业务拆解能力",
+        "普通话流利",
+        "英语、粤语可日常工作沟通",
+        "Office",
+        "Excel",
+        "思维导图",
+        "文档编辑工具"
+      ],
+      "posted_at": "2026-12-08T03:19:47",
+      "first_seen_at": "2026-12-08T20:25:44.698953",
+      "last_seen_at": "2026-12-17T20:56:20.353850"
+    },
+    {
+      "id": 1196570,
+      "title": "项目实施工程师(海外)",
+      "company": "东方电子股份有限公司",
+      "brand": "东方电子",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230483154907956155",
+      "status": "open",
+      "cities": [
+        "烟台"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "烟台"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文档撰写",
+        "系统软件的测试",
+        "系统软件的安装",
+        "系统软件的部署",
+        "系统软件的调试",
+        "操作系统",
+        "数据库",
+        "网络基础知识",
+        "英语",
+        "俄语",
+        "西班牙语"
+      ],
+      "posted_at": "2026-12-08T00:44:15",
+      "first_seen_at": "2026-12-08T19:11:03.632615",
+      "last_seen_at": "2026-12-17T19:08:36.070496"
+    },
+    {
+      "id": 1196567,
+      "title": "项目实施工程师（国内）",
+      "company": "东方电子股份有限公司",
+      "brand": "东方电子",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230486604957877164",
+      "status": "open",
+      "cities": [
+        "烟台"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "烟台"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气类",
+        "自动化",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机、电气、自动化相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文档撰写",
+        "系统软件的测试",
+        "系统软件的安装",
+        "系统软件的部署",
+        "系统软件的调试",
+        "常用的操作系统、数据库、网络基础知识"
+      ],
+      "posted_at": "2026-12-07T16:00:00",
+      "first_seen_at": "2026-12-08T19:11:03.632615",
+      "last_seen_at": "2026-12-17T19:08:36.070496"
+    },
+    {
+      "id": 1194328,
+      "title": "系统实施岗",
+      "company": "福建植护网络科技有限公司",
+      "brand": "福建植护网络科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://zp.zhihuhouse.com/campus/detail?jobAdId=730bcdc5-6c23-4b93-9dfc-90fb5bb6dd8e",
+      "status": "open",
+      "cities": [
+        "福州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "福州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "计算机类",
+        "信息管理与信息系统",
+        "财务管理"
+      ],
+      "graduation_requirement": "27届全日制本科及以上学历，计算机、信息管理、财务管理或相关专业；",
+      "major_requirement": "27届全日制本科及以上学历，计算机、信息管理、财务管理或相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "OA/飞书、OMS、WMS 或 ERP 中至少两类系统的配置与实施",
+        "主流数据库（MySQL / SQL Server / Oracle 等）",
+        "数据查询",
+        "日常运维",
+        "基础故障排查能力",
+        "流程梳理",
+        "文档编写",
+        "沟通培训能力",
+        "问题分析与解决能力"
+      ],
+      "posted_at": "2026-12-07T12:35:56",
+      "first_seen_at": "2026-12-07T19:07:45.369349",
+      "last_seen_at": "2026-12-17T19:09:04.098845"
+    },
+    {
+      "id": 1194292,
+      "title": "FDE工程师",
+      "company": "三一集团有限公司",
+      "brand": "三一集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3w1kBC1XdTqm3hTQeR327hLH.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sany.zhiye.com/campus/detail?jobAdId=ce536117-a41a-4858-87b0-f0addcc278bd",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机相关专业或能借助 AI 进行开发。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "借助 AI 进行开发",
+        "垂直业务场景（如制造/HR/财务/销售等）",
+        "AI 模型在该场景的能力边界",
+        "基础技术/产品思维",
+        "AI 研发项目管理能力"
+      ],
+      "posted_at": "2026-12-07T07:12:31",
+      "first_seen_at": "2026-12-07T19:04:57.453948",
+      "last_seen_at": "2026-12-17T21:50:20.949923"
+    },
+    {
+      "id": 1195850,
+      "title": "数智平台管理(J10293)",
+      "company": "中外运集装箱运输有限公司",
+      "brand": "中外运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230377321410855766",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "数据科学",
+        "人工智能",
+        "计算机类",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "研究生及以上学历，计算机，人工智能，数据科学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流AI工具/平台如大模型应用平台，智能分析系统",
+        "AI应用与企业业务的结合逻辑",
+        "文档撰写能力",
+        "沟通协调与问题解决能力"
+      ],
+      "posted_at": "2026-12-07T07:11:07",
+      "first_seen_at": "2026-12-07T20:58:51.873400",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1194795,
+      "title": "电力交易岗",
+      "company": "国家电投集团河北电力有限公司",
+      "brand": "国家电投集团河北电力",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230354096928850780",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源经济",
+        "数学类",
+        "统计学类"
+      ],
+      "graduation_requirement": "国内普通高校全日制2027年应届毕业生，或通过国家教育部学历学位认证的国（境）外院校应届留学生，成绩合格，取得相应学历、学位。",
+      "major_requirement": "招聘专业：统计学类、数学类、电力营销、能源经济等。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-04T16:00:00",
+      "first_seen_at": "2026-12-07T19:30:47.300101",
+      "last_seen_at": "2026-12-17T19:23:05.622562"
+    },
+    {
+      "id": 1194715,
+      "title": "电力交易岗",
+      "company": "国家电投集团河北电力有限公司",
+      "brand": "国家电投集团河北电力",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230354096928850780",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "能源经济",
+        "数学类",
+        "统计学类"
+      ],
+      "graduation_requirement": "国内普通高校全日制2027年应届毕业生，或通过国家教育部学历学位认证的国（境）外院校应届留学生，成绩合格，取得相应学历、学位。",
+      "major_requirement": "招聘专业：统计学类、数学类、电力营销、能源经济等。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-04T16:00:00",
+      "first_seen_at": "2026-12-07T19:29:14.406699",
+      "last_seen_at": "2026-12-17T19:20:44.698512"
+    },
+    {
+      "id": 1192639,
+      "title": "2027校招-芯片项目管理专员",
+      "company": "超维无际",
+      "brand": "超维无际",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1KHycl493yPc1uTXVT1iKpeC.webp",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/infiscale/144753#/job/d425dbca-0217-4a5a-8311-bca0a7811f8e",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "硬件项目经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "微电子科学与工程",
+        "自动化",
+        "计算机类",
+        "工程管理"
+      ],
+      "graduation_requirement": "2027校招-芯片项目管理专员\n本科及以上学历的应届毕业生，微电子、电子工程、计算机、自动化、工程管理、项目管理等相关专业优先。\n具有海外学习经历的应届毕业生优先，具备良好的英文沟通能力，能够阅读英文技术资料，并参与跨文化协作。",
+      "major_requirement": "本科及以上学历的应届毕业生，微电子、电子工程、计算机、自动化、工程管理、项目管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文沟通能力",
+        "阅读英文技术资料",
+        "Excel、PowerPoint等办公工具"
+      ],
+      "posted_at": "2026-12-04T09:30:26",
+      "first_seen_at": "2026-12-04T20:22:21.486703",
+      "last_seen_at": "2026-12-17T19:57:34.958943"
+    },
+    {
+      "id": 1193429,
+      "title": "高级项目经理、课题牵头人",
+      "company": "江西省华赣环境技术研发有限公司",
+      "brand": "江西省华赣环境技术研发",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "http://hr.jxic.com/RedseaPlatform/zhaopin/zpChannelQrCode/officeWebsite.mob?configId=campus_recruit&detailRequestId=cabe2949aa6e4d198cda7f00abf96d2f&jumpPageId=detail&recruitWay=4&rootId=jiangtougroup",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "研究方向为工业污水、重金属污染防控、固危废资源化利用等。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "工业污水",
+        "重金属污染防控",
+        "固危废资源化利用"
+      ],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T21:24:58.997007",
+      "last_seen_at": "2026-12-17T20:55:15.552249"
+    },
+    {
+      "id": 1191411,
+      "title": "校招-项目管理工程师（海外BU，英语方向）-广州",
+      "company": "联友科技",
+      "brand": "联友科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://szly.zhiye.com/campus/detail?jobAdId=6cb80cee-04be-42fb-b322-8b668bf23fbf",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "2026年8月-2027年7月毕业的海外硕士及以上学历（未缴纳过社保）",
+      "major_requirement": "计算机、软件工程等相关专业毕业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-03T09:08:04",
+      "first_seen_at": "2026-12-03T19:46:34.868230",
+      "last_seen_at": "2026-12-17T22:10:39.818117"
+    },
+    {
+      "id": 1184264,
+      "title": "方案论证与实施岗",
+      "company": "中国电科发展战略研究中心",
+      "brand": "中国电科发展战略研究中心",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ULTi01BQopv2C9nxX3pEMVz.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229773292041405068",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "电子信息类",
+        "电子科学与技术",
+        "通信工程",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "信息安全",
+        "网络空间安全",
+        "网络安全与执法"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机类、电子信息类、电子科学与技术类、信息与通信工程类、计算机科学与技术类、网络安全类、信息安全类、通信类、软件工程类、网络空间安全类或相关领域理工科专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据中台",
+        "微服务",
+        "国产化适配技术",
+        "PLM",
+        "MES",
+        "ERP系统",
+        "科研生产基本流程",
+        "文字撰写和逻辑分析能力",
+        "需求分析与总体设计能力",
+        "跨部门沟通、项目统筹能力"
+      ],
+      "posted_at": "2026-12-03T03:12:16",
+      "first_seen_at": "2026-12-03T16:07:22.613991",
+      "last_seen_at": "2026-12-17T19:06:46.739666"
+    },
+    {
+      "id": 1185007,
+      "title": "项目管理工程师",
+      "company": "航天科技控股集团股份有限公司",
+      "brand": "航天科技控股集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sXYt53tPqe71RfaGL187U3W.ico",
+      "company_tags": [
+        "unicorn",
+        "listed",
+        "ai_startup"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229669175054831607",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "经管、企业管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-02T01:00:00",
+      "first_seen_at": "2026-12-03T16:17:35.787808",
+      "last_seen_at": "2026-12-17T19:12:59.816179"
+    },
+    {
+      "id": 1184189,
+      "title": "项目管理工程师",
+      "company": "航天科技控股集团股份有限公司",
+      "brand": "航天科技控股集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sXYt53tPqe71RfaGL187U3W.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229669175054831607",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士、博士研究生学历，经管、企业管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-02T01:00:00",
+      "first_seen_at": "2026-12-03T16:06:09.315116",
+      "last_seen_at": "2026-12-17T19:06:21.238703"
+    },
+    {
+      "id": 1185974,
+      "title": "项目经理（遥感数据）",
+      "company": "北京航天世景信息技术有限公司",
+      "brand": "北京航天世景信息技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/20nmFd28gGQN1ZgVIk2v6MlU.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229481245053030411",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "测绘类",
+        "遥感科学与技术"
+      ],
+      "graduation_requirement": "硕士及以上学历应届毕业生，遥感、测绘、地信相关专业",
+      "major_requirement": "遥感、测绘、地信相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "文字表达与汇报能力",
+        "AI",
+        "各类办公软件",
+        "ArcGIS",
+        "ENVI SARscape",
+        "ERDAS"
+      ],
+      "posted_at": "2026-12-01T10:05:09",
+      "first_seen_at": "2026-12-03T16:33:18.139691",
+      "last_seen_at": "2026-12-17T19:21:23.406983"
+    },
+    {
+      "id": 1186782,
+      "title": "核理化院-科技管理岗(J31672)",
+      "company": "核工业理化工程研究院",
+      "brand": "核工业理化工程研究院",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=186ba9bd-8363-4382-a99e-bcfc75b1e2ca",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "专业不限，硕士及以上学历",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字表达能力",
+        "组织协调沟通能力"
+      ],
+      "posted_at": "2026-12-01T06:49:56",
+      "first_seen_at": "2026-12-03T17:07:51.913545",
+      "last_seen_at": "2026-12-17T20:06:42.486005"
+    },
+    {
+      "id": 1185968,
+      "title": "项目经理（智慧水利）",
+      "company": "北京航天世景信息技术有限公司",
+      "brand": "北京航天世景信息技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/20nmFd28gGQN1ZgVIk2v6MlU.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229481018174738426",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "水利类",
+        "智慧水利"
+      ],
+      "graduation_requirement": "硕士及以上学历应届毕业生",
+      "major_requirement": "水利、计算机等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "沟通协调能力",
+        "AI等提升工作效率",
+        "文档编撰",
+        "Word、Excel、PPT等各类办公软件",
+        "Axure等原型开发工具"
+      ],
+      "posted_at": "2026-12-01T01:45:47",
+      "first_seen_at": "2026-12-03T16:33:18.139691",
+      "last_seen_at": "2026-12-17T19:21:23.406983"
+    },
+    {
+      "id": 1187397,
+      "title": "软件实施",
+      "company": "金沙河",
+      "brand": "金沙河",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UtPSa2snr2837O6YMR7eVZ.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/jinshahe/172069#/job/ff82554a-f072-4e52-babe-769d03e52cae",
+      "status": "open",
+      "cities": [
+        "邢台"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "邢台"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本科及以上学历，要求计算机、软件工程、软件开发、信息管理等相关专业，掌握python开发的优先，24-26届",
+      "major_requirement": "要求计算机、软件工程、软件开发、信息管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7500,
+      "salary_max": 8500,
+      "skills": [],
+      "posted_at": "2026-12-01T00:33:16",
+      "first_seen_at": "2026-12-03T17:33:08.353471",
+      "last_seen_at": "2026-12-17T19:45:28.522052"
+    },
+    {
+      "id": 1188707,
+      "title": "项目管理助理（官方ETC）",
+      "company": "河南省视博电子股份有限公司",
+      "brand": "河南省视博电子",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cSuHNu1uM73Fc2z22LJOHz.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229505614311591928",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "1、应届硕士及以上学历，计算机、软件工程、信息管理、项目管理等相关专业；",
+      "major_requirement": "1、应届硕士及以上学历，计算机、软件工程、信息管理、项目管理等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 10000,
+      "skills": [
+        "软件项目开发基本流程",
+        "文档编写能力",
+        "Office 办公软件"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180430,
+      "title": "IT项目经理 - IT",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7713915477555448069/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "通信工程",
+        "计算机类",
+        "网络工程"
+      ],
+      "graduation_requirement": "2027届获得本科及以上学历，网络、通信和计算机等相关专业",
+      "major_requirement": "网络、通信和计算机等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-30T10:53:56.162000",
+      "first_seen_at": "2026-11-30T19:00:18.141420",
+      "last_seen_at": "2026-12-17T19:11:01.081552"
+    },
+    {
+      "id": 1182837,
+      "title": "技术业务管培生（AI方向）",
+      "company": "中电金信数字科技集团股份有限公司",
+      "brand": "中电金信数字科技集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/55acW42ERRc5JYnNY7uec.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229360087129395194",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "金融工程",
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "软件工程",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士及以上学历，理工科或经管类复合背景优先，计算机、软件工程、人工智能、电子信息、数理统计、金融工程、管理科学与工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大模型",
+        "机器学习",
+        "数据分析",
+        "软件工程意识",
+        "软件研发流程",
+        "系统架构",
+        "项目管理"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T21:15:01.542855",
+      "last_seen_at": "2026-12-17T19:06:10.376552"
+    },
+    {
+      "id": 1182328,
+      "title": "技术业务管培生（AI方向）",
+      "company": "中电金信数字科技集团股份有限公司",
+      "brand": "中电金信数字科技集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229360087129395194",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "金融工程",
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "软件工程",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，理工科或经管类复合背景优先，计算机、软件工程、人工智能、电子信息、数理统计、金融工程、管理科学与工程等相关专业",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大模型",
+        "机器学习",
+        "数据分析",
+        "软件研发流程",
+        "系统架构",
+        "项目管理"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T20:38:49.374566",
+      "last_seen_at": "2026-12-17T19:19:22.992252"
+    },
+    {
+      "id": 1179021,
+      "title": "智驾系统工程师(J14515)",
+      "company": "北京汽车股份有限公司",
+      "brand": "北汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=9894a0e6-dc72-4260-9ff4-f6cc288cf2ee",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "硬件项目经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "通信工程",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027 届硕士及以上学历，车辆工程、计算机、软件工程、通信工程等相关专业。",
+      "major_requirement": "2027 届硕士及以上学历，车辆工程、计算机、软件工程、通信工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计划梳理",
+        "信息汇总能力"
+      ],
+      "posted_at": "2026-11-27T18:43:45",
+      "first_seen_at": "2026-11-27T22:18:53.284530",
+      "last_seen_at": "2026-12-17T19:46:44.103290"
+    },
+    {
+      "id": 1178947,
+      "title": "校招-系统运营工程师（金华）(J18551)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=67599156-173d-478a-bdba-a8e2bea1049d",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "自动化类",
+        "计算机类"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "本科及以上学历，计算机类、自动化类专业优先，具备开发能力优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "MES系统的功能架构与内在逻辑",
+        "MES与上下游系统/设备的集成交互，包括SAP、WMS、IOT、中控、BDC、PLC等",
+        "整车冲、焊、涂、总四大工艺的制造模式及信息化建设思路",
+        "Oracle、SQL Server等主流数据库操作和应用",
+        "可视化报表开发能力"
+      ],
+      "posted_at": "2026-11-27T15:36:09",
+      "first_seen_at": "2026-11-27T22:02:16.004393",
+      "last_seen_at": "2026-12-17T21:26:20.590202"
+    },
+    {
+      "id": 1180953,
+      "title": "ERP实施顾问",
+      "company": "陕西宝旭网络科技有限公司",
+      "brand": "陕西宝旭网络科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/200cb6XqPu82DB1sW10UoLQ.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228934892195418117",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学",
+        "信息管理与信息系统",
+        "会计学",
+        "财务管理",
+        "审计学"
+      ],
+      "graduation_requirement": "1：26届、27届应届毕业生、统招公办一本、二本学历",
+      "major_requirement": "2： 会计学、财务管理、金融学、审计学、信息管理与信息系统等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 7500,
+      "skills": [
+        "SQL",
+        "ORACLE等数据库"
+      ],
+      "posted_at": "2026-11-27T04:00:00",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1182847,
+      "title": "项目经理-2027校招岗位-南昌岗",
+      "company": "太极计算机股份有限公司",
+      "brand": "太极计算机",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228899431150260209",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "网络安全与执法"
+      ],
+      "graduation_requirement": "项目经理-2027校招岗位-南昌岗",
+      "major_requirement": "计算机、软件工程、电子信息、网络安全、人工智能等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "具备良好的组织规划能力和项目管理经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "组织规划能力",
+        "项目管理经验",
+        "有效沟通",
+        "问题解决能力",
+        "项目管理工具和方法论",
+        "Gantt图",
+        "敏捷",
+        "水落石出"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-30T21:15:12.701659",
+      "last_seen_at": "2026-12-17T19:06:46.739666"
+    },
+    {
+      "id": 1176106,
+      "title": "研发项目运营工程师(J14983)",
+      "company": "长江存储",
+      "brand": "长江存储",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://ymtc.zhiye.com/campus/detail?jobAdId=11ab46d6-ab5f-4738-aa1b-3025ead458ae",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机科学与技术",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历专业：硕士学历，计算机科学，软件工程，电子信息、信息管理等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软件开发全生命周期及常用开发模式（Agile/Scrum）",
+        "至少一种编程语言（如python/shell）",
+        "基本的代码阅读能力",
+        "结构化思维能力"
+      ],
+      "posted_at": "2026-11-26T17:00:49",
+      "first_seen_at": "2026-11-26T22:21:06.689971",
+      "last_seen_at": "2026-12-17T22:16:20.191173"
+    },
+    {
+      "id": 1176336,
+      "title": "成都交付工程师(J11756)",
+      "company": "新点软件",
+      "brand": "新点软件",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NWwYH2fWnEr3WYXwE2VuNSb.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://epoint.zhiye.com/campus/detail?jobAdId=bca79ea7-908d-42df-b7bf-e6bc03cd2777",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "拥有项目交付工作经验，承担过 1 个以上项目交付负责人或业务模块负责人",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软硬件项目的交付过程",
+        "需求调研",
+        "跟进开发",
+        "需求验证",
+        "各类基础办公软件"
+      ],
+      "posted_at": "2026-11-26T16:26:03",
+      "first_seen_at": "2026-11-26T23:11:50.128916",
+      "last_seen_at": "2026-12-17T20:42:32.311203"
+    },
+    {
+      "id": 1176339,
+      "title": "郑州交付工程师(J11753)",
+      "company": "新点软件",
+      "brand": "新点软件",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NWwYH2fWnEr3WYXwE2VuNSb.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://epoint.zhiye.com/campus/detail?jobAdId=70b12c00-0cd6-4829-86c8-b318bcd5ce09",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "拥有项目交付工作经验，承担过 1 个以上项目交付负责人或业务模块负责人",
+      "graduation_years": [],
+      "accepts_fresh_grad": false,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软硬件项目的交付过程",
+        "需求调研",
+        "跟进开发",
+        "需求验证",
+        "各类基础办公软件"
+      ],
+      "posted_at": "2026-11-26T16:19:31",
+      "first_seen_at": "2026-11-26T23:11:50.128916",
+      "last_seen_at": "2026-12-17T20:42:32.311203"
+    },
+    {
+      "id": 1172125,
+      "title": "核能产业管理",
+      "company": "国家核电技术有限公司",
+      "brand": "国家核电技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228642271090708195",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "工学",
+        "机械类",
+        "材料科学与工程",
+        "能源动力类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业要求：核科学与技术、能源动力、机械、材料科学与工程、动力工程及工程热物理类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13000,
+      "salary_max": 16000,
+      "skills": [],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-25T20:31:36.822808",
+      "last_seen_at": "2026-12-17T19:23:05.622562"
+    },
+    {
+      "id": 1172124,
+      "title": "国际业务/技转管理",
+      "company": "国家核电技术有限公司",
+      "brand": "国家核电技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228642271728242403",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "资源与环境经济学",
+        "机械类",
+        "能源动力类",
+        "国际商务"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：国际商务、机械、资源与环境、能源动力、工商管理学类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13000,
+      "salary_max": 16000,
+      "skills": [],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-25T20:31:36.822808",
+      "last_seen_at": "2026-12-17T19:23:05.622562"
+    },
+    {
+      "id": 1172123,
+      "title": "型号研发管理",
+      "company": "国家核电技术有限公司",
+      "brand": "国家核电技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228642272348999395",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "工学",
+        "机械类",
+        "材料科学与工程",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：核科学与技术、动力工程与工程热物理、管理科学与工程、材料科学与工程、机械类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13000,
+      "salary_max": 16000,
+      "skills": [],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-25T20:31:36.822808",
+      "last_seen_at": "2026-12-17T19:23:05.622562"
+    },
+    {
+      "id": 1172108,
+      "title": "核能产业管理",
+      "company": "国家核电技术有限公司",
+      "brand": "国家核电技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228642271090708195",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "工学",
+        "机械类",
+        "材料科学与工程",
+        "能源动力类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：核科学与技术、能源动力、机械、材料科学与工程、动力工程及工程热物理类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13000,
+      "salary_max": 16000,
+      "skills": [],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-25T20:30:45.202912",
+      "last_seen_at": "2026-12-17T19:20:44.698512"
+    },
+    {
+      "id": 1172107,
+      "title": "国际业务/技转管理",
+      "company": "国家核电技术有限公司",
+      "brand": "国家核电技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228642271728242403",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "资源与环境经济学",
+        "机械类",
+        "能源动力类",
+        "国际商务"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业要求：国际商务、机械、资源与环境、能源动力、工商管理学类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13000,
+      "salary_max": 16000,
+      "skills": [],
+      "posted_at": "2026-11-26T12:00:00",
+      "first_seen_at": "2026-11-25T20:30:45.202912",
+      "last_seen_at": "2026-12-17T19:20:44.698512"
+    },
+    {
+      "id": 1175245,
+      "title": "信息化岗",
+      "company": "国家电投集团保险经纪有限公司",
+      "brand": "国家电投集团保险经纪",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228777306624102097",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机科学与技术",
+        "软件工程",
+        "网络空间安全"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机科学与技术、软件工程、电子信息、网络空间安全专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "文字写作能力",
+        "Word、Excel等办公软件"
+      ],
+      "posted_at": "2026-11-26T00:00:00",
+      "first_seen_at": "2026-11-26T20:35:21.611962",
+      "last_seen_at": "2026-12-17T19:20:44.698512"
+    },
+    {
+      "id": 1172578,
+      "title": "项目管理",
+      "company": "北京航天华盛科贸发展有限公司",
+      "brand": "北京航天华盛科贸发展",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1OOhFY1gDfPv3t7taO2Ktp7Z.ico",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228637434907201243",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "自动化"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "自动化等工科相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 18000,
+      "skills": [
+        "基础工程常识",
+        "工程项目基本流程",
+        "沟通协调能力",
+        "基础工程图纸"
+      ],
+      "posted_at": "2026-11-25T15:08:30",
+      "first_seen_at": "2026-11-25T21:04:46.713121",
+      "last_seen_at": "2026-12-17T19:12:59.816179"
+    },
+    {
+      "id": 1172567,
+      "title": "科研管理岗(009402)",
+      "company": "中冶天工集团有限公司",
+      "brand": "中冶天工集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://minmetals.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=288201",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "机器人工程",
+        "土木工程",
+        "智能建造"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "智能建造/机器人工程/土木工程（数字化建造方向）等专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-25T11:19:36",
+      "first_seen_at": "2026-11-25T21:03:55.446837",
+      "last_seen_at": "2026-12-17T19:10:38.264286"
+    },
+    {
+      "id": 1172553,
+      "title": "科研管理岗(009402)",
+      "company": "中冶天工集团有限公司",
+      "brand": "中冶天工集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=288201",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "phd",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "机器人工程",
+        "土木工程",
+        "智能建造"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "智能建造/机器人工程/土木工程（数字化建造方向）等专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-25T11:19:36",
+      "first_seen_at": "2026-11-25T21:01:25.415891",
+      "last_seen_at": "2026-12-17T19:13:35.752895"
+    },
+    {
+      "id": 1172171,
+      "title": "数字化建设岗",
+      "company": "中旅免税-中免投资发展有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228648247286042339",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "计算机科学与技术",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "在校期间有AI、物联网等相关技术的项目实践经历，曾独立或参与完成过相关产品、应用的优先考虑",
+      "major_requirement": "本科及以上学历，软件工程、信息管理与信息系统、计算机科学与技术等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件",
+        "基础数据统计",
+        "AI、物联网、大数据等数字化技术",
+        "梳理业务流程",
+        "编写制度文档"
+      ],
+      "posted_at": "2026-11-25T11:11:11",
+      "first_seen_at": "2026-11-25T20:32:05.724603",
+      "last_seen_at": "2026-12-17T19:19:22.992252"
+    },
+    {
+      "id": 1172691,
+      "title": "项目管理员(J15573)",
+      "company": "重庆红宇摩擦制品有限公司",
+      "brand": "重庆红宇摩擦制品",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1saMjV2m223xfBlyA4hpl39.svg",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228610130759913185",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "机械设计制造及其自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "有从事机械设计类相关学习及工作经验。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "专业英语六级(TEM-6)",
+        "英文阅读与写作能力",
+        "Office办公软件",
+        "Excel数据处理",
+        "PPT汇报资料制作",
+        "机械设计"
+      ],
+      "posted_at": "2026-11-25T10:37:04",
+      "first_seen_at": "2026-11-25T21:21:02.786689",
+      "last_seen_at": "2026-12-17T19:06:58.521961"
+    },
+    {
+      "id": 1168640,
+      "title": "建造-数字化岗(J10692)",
+      "company": "上海核工程研究设计院股份有限公司",
+      "brand": "上海核工程研究设计院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228503695833173133",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 16000,
+      "salary_max": 25000,
+      "skills": [
+        "办公软件",
+        "建筑工程施工流程",
+        "项目管理基本逻辑"
+      ],
+      "posted_at": "2026-11-24T16:59:34",
+      "first_seen_at": "2026-11-24T20:36:49.630865",
+      "last_seen_at": "2026-12-17T19:23:05.622562"
+    },
+    {
+      "id": 1168586,
+      "title": "建造-数字化岗(J10692)",
+      "company": "上海核工程研究设计院股份有限公司",
+      "brand": "上海核工程研究设计院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228503695833173133",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 16000,
+      "salary_max": 25000,
+      "skills": [
+        "各种办公软件",
+        "建筑工程施工流程与项目管理基本逻辑",
+        "将工程业务问题转化为数字化解决方案"
+      ],
+      "posted_at": "2026-11-24T16:59:34",
+      "first_seen_at": "2026-11-24T20:36:04.451065",
+      "last_seen_at": "2026-12-17T19:20:44.698512"
+    },
+    {
+      "id": 1168755,
+      "title": "【27届校招】质量运营培训生（软件质量管理）",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7711685724391180571/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "【27届校招】质量运营培训生（软件质量管理）\n学历专业： 2027届本科及以上学历，软件工程、计算机科学与技术、电子信息、自动化、通信工程、车辆工程等相关专业。",
+      "major_requirement": "学历专业： 2027届本科及以上学历，软件工程、计算机科学与技术、电子信息、自动化、通信工程、车辆工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "软件工程基础知识",
+        "软件开发生命周期",
+        "需求分析、架构设计、编码实现、软件测试、集成验证及版本发布等基本流程",
+        "ASPICE、CMMI、ISO 26262、ISO/IEC 12207 等软件研发及质量管理相关标准",
+        "软件 V 模型及过程能力评估方法",
+        "质量管理基本方法",
+        "流程梳理",
+        "过程审核",
+        "问题分析",
+        "根因分析",
+        "Office 办公软件",
+        "数据分析和文档编写能力",
+        "英语读写能力",
+        "英文沟通能力"
+      ],
+      "posted_at": "2026-11-24T10:45:48.886000",
+      "first_seen_at": "2026-11-24T20:52:11.107559",
+      "last_seen_at": "2026-12-17T19:33:19.761820"
+    },
+    {
+      "id": 1165787,
+      "title": "骏安供应链科技有限公司技术研发岗",
+      "company": "骏安供应链科技有限公司",
+      "brand": "骏安供应链科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/284cMY3AGVyLxMfiW1kazXl.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://norincogroupzhaopin.zhiye.com/campus/detail?jobAdId=15f5f3af-03e1-47f1-b7a2-151712756ffa",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "硬件项目经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "硬件设备、系统平台技术知识",
+        "产品功能性能和质量检验标准",
+        "硬件产品或软件产品研发能力",
+        "沟通能力",
+        "写作能力"
+      ],
+      "posted_at": "2026-11-23T17:14:53",
+      "first_seen_at": "2026-11-23T21:47:08.709362",
+      "last_seen_at": "2026-12-17T21:56:21.312978"
+    },
+    {
+      "id": 1166147,
+      "title": "AIDC校招生(J16773)",
+      "company": "国轩高科",
+      "brand": "国轩高科",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42SP0r2dnamb1XOZ9q1lFiHp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://gotion.zhiye.com/campus/detail?jobAdId=3f897e69-7636-4221-bed3-5b4c3750b668",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "能源动力类",
+        "电气类",
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "2026 / 2027 届本科及以上，通信、计算机、电子信息、自动化、电气、能源动力、机械等相关专业；",
+      "major_requirement": "2026 / 2027 届本科及以上，通信、计算机、电子信息、自动化、电气、能源动力、机械等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文可作为工作语言"
+      ],
+      "posted_at": "2026-11-23T09:37:30",
+      "first_seen_at": "2026-11-23T22:10:51.404776",
+      "last_seen_at": "2026-12-17T20:40:20.007362"
+    },
+    {
+      "id": 1162593,
+      "title": "ERP实施及维护",
+      "company": "北京其然科技有限公司",
+      "brand": "北京其然科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/36fvT84brHTT22QhT0SYWc4.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228176700544912521",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "财务、计算机等ERP相关专业优先考虑",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "用友U9产品的实施过程"
+      ],
+      "posted_at": "2026-11-22T11:37:33",
+      "first_seen_at": "2026-11-22T19:00:23.157948",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1159705,
+      "title": "27届-软件代表/项目经理（英语）",
+      "company": "华曦达",
+      "brand": "华曦达",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HXUL32EZqxU3blvQw4tSoid.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.sdmctech.com/campus/detail?jobAdId=a1f42466-a9e5-4f33-9d49-7a65d0200d08",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "27届-软件代表/项目经理（英语）",
+      "major_requirement": "本科及以上学历，计算机科学与技术、软件工程、电子信息、通信工程、自动化等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听说读写流利",
+        "软件工程知识",
+        "基础的技术原理",
+        "底层技术原理"
+      ],
+      "posted_at": "2026-11-20T17:06:50",
+      "first_seen_at": "2026-11-20T19:46:20.539637",
+      "last_seen_at": "2026-12-17T19:05:29.608480"
+    },
+    {
+      "id": 1161421,
+      "title": "实施工程师",
+      "company": "豪迈集团",
+      "brand": "豪迈集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://himile1.zhiye.com/campus/detail?jobAdId=a6dd9cb7-26da-4988-9b8a-bf99ac75722b",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机类",
+        "软件工程",
+        "物联网工程",
+        "信息管理与信息系统",
+        "会计学",
+        "财务管理"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "信息管理与信息系统、计算机、财务管理、会计、软件工程、物联网、电子信息等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-20T15:36:15",
+      "first_seen_at": "2026-11-20T22:28:55.655671",
+      "last_seen_at": "2026-12-17T21:18:39.664362"
+    },
+    {
+      "id": 1161406,
+      "title": "实施工程师",
+      "company": "豪迈",
+      "brand": "豪迈",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://himile.zhiye.com/campus/detail?jobAdId=a6dd9cb7-26da-4988-9b8a-bf99ac75722b",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电子信息类",
+        "计算机类",
+        "软件工程",
+        "物联网工程",
+        "信息管理与信息系统",
+        "会计学",
+        "财务管理"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "信息管理与信息系统、计算机、财务管理、会计、软件工程、物联网、电子信息等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-20T15:36:15",
+      "first_seen_at": "2026-11-20T22:28:16.299925",
+      "last_seen_at": "2026-12-17T21:12:24.205449"
+    },
+    {
+      "id": 1161175,
+      "title": "Project Management (Campus)",
+      "company": "大众汽车（中国）投资有限公司",
+      "brand": "大众汽车投资",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/vwa/118095#/job/2363ad67-e3de-4f53-a66a-5bac081a8be4",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Master’s degree in automotive/ electrical/ industrial engineering, computing or similar",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "have internship experience in the automotive/ electronic industry or similar",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "online services",
+        "in-car infotainment systems/ function in theory and exercise",
+        "vehicle electronic architecture",
+        "online communication units",
+        "in car infotainment systems/ function",
+        "HW/ SW development process for embedded systems",
+        "technical project management (time management/ planning/ monitoring)",
+        "communication",
+        "business language skills in English (written and verbal)"
+      ],
+      "posted_at": "2026-11-20T13:29:50",
+      "first_seen_at": "2026-11-20T21:56:42.128154",
+      "last_seen_at": "2026-12-17T20:57:27.057448"
+    },
+    {
+      "id": 1161692,
+      "title": "项目经理(J11395)",
+      "company": "绿源集团控股",
+      "brand": "绿源集团控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=b8c56b24-716f-4a08-9c56-f6378d874da5",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，专业不限，市场营销、工商管理、国际贸易等相关专业优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office 办公软件",
+        "基础数据分析能力"
+      ],
+      "posted_at": "2026-11-20T11:43:16",
+      "first_seen_at": "2026-11-20T23:07:24.108264",
+      "last_seen_at": "2026-12-17T21:36:23.247848"
+    },
+    {
+      "id": 1160943,
+      "title": "系统开发工程师",
+      "company": "湖北智慧光子技术有限公司",
+      "brand": "湖北智慧光子技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/LXXtVZF5gu1oJtIn1IzEl3.png",
+      "company_tags": [
+        "soe",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227890670637943944",
+      "status": "open",
+      "cities": [
+        "黄石"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "黄石"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [
+        "oracle、SQL、MYQL等主流数据库的操作技巧"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T21:49:45.076683",
+      "last_seen_at": "2026-12-17T19:21:27.580957"
+    },
+    {
+      "id": 1160324,
+      "title": "活动项目助理-2027校招-贵阳",
+      "company": "中青博联整合营销顾问股份有限公司",
+      "brand": "中青博联整合营销顾问",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227882184839531676",
+      "status": "open",
+      "cities": [
+        "贵阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "贵州",
+          "city": "贵阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "活动项目助理-2027校招-贵阳",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 7000,
+      "skills": [
+        "常用办公软件",
+        "项目管理流程"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T20:39:38.332926",
+      "last_seen_at": "2026-12-17T19:19:22.992252"
+    },
+    {
+      "id": 1160133,
+      "title": "系统开发工程师",
+      "company": "湖北智慧光子技术有限公司",
+      "brand": "湖北智慧光子技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ym2aD1ilBjG3KOUyX2748aG.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227890670637943944",
+      "status": "open",
+      "cities": [
+        "黄石"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "黄石"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [
+        "oracle、SQL、MYQL等主流数据库的操作技巧"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T20:30:27.178315",
+      "last_seen_at": "2026-12-17T19:06:21.238703"
+    },
+    {
+      "id": 1156794,
+      "title": "技术质量部 科技科科员",
+      "company": "中色正锐（山东）铜业有限公司",
+      "brand": "中色正锐铜业",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227732320596003994",
+      "status": "open",
+      "cities": [
+        "聊城"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "聊城"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [],
+      "posted_at": "2026-11-19T17:41:52",
+      "first_seen_at": "2026-11-19T20:46:22.615106",
+      "last_seen_at": "2026-12-17T19:19:22.992252"
+    },
+    {
+      "id": 1156913,
+      "title": "【27届校招】服务工程培训生（机器人方向）",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7709806206060251446/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械工程",
+        "车辆工程",
+        "自动化",
+        "机器人工程",
+        "工业工程"
+      ],
+      "graduation_requirement": "【27届校招】服务工程培训生（机器人方向）",
+      "major_requirement": "本科及以上学历，机器人工程、自动化、机械工程、电子工程、机电一体化、车辆工程、工业工程等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "机器人基本结构与工作原理",
+        "机械结构",
+        "电控系统",
+        "传感器",
+        "驱动模块",
+        "三维设计软件（CATIA / SolidWorks / UG 等）",
+        "工程制图工具",
+        "项目管理"
+      ],
+      "posted_at": "2026-11-19T09:11:14.366000",
+      "first_seen_at": "2026-11-19T21:13:59.048964",
+      "last_seen_at": "2026-12-17T19:33:19.761820"
+    },
+    {
+      "id": 1156895,
+      "title": "【27届校招】服务工程培训生（机器人方向）",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7709806206060251446/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械工程",
+        "车辆工程",
+        "自动化",
+        "机器人工程",
+        "工业工程"
+      ],
+      "graduation_requirement": "【27届校招】服务工程培训生（机器人方向）",
+      "major_requirement": "本科及以上学历，机器人工程、自动化、机械工程、电子工程、机电一体化、车辆工程、工业工程等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "机器人基本结构与工作原理",
+        "机械结构",
+        "电控系统",
+        "传感器",
+        "驱动模块",
+        "三维设计软件（CATIA / SolidWorks / UG 等）",
+        "工程制图工具",
+        "项目管理"
+      ],
+      "posted_at": "2026-11-19T09:11:14.366000",
+      "first_seen_at": "2026-11-19T21:00:42.529292",
+      "last_seen_at": "2026-12-17T19:33:03.878457"
+    }
+  ]
+}
