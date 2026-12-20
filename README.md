@@ -1,8 +1,8 @@
 # 2027 技术项目管理校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的技术项目管理方向的校招岗位，共 84 个，每天自动更新。
+最近 30 天企业官网新发布的技术项目管理方向的校招岗位，共 78 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_project-management_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,10 +50,10 @@
 
 ## 目录
 
-- [项目经理/主管](#项目经理主管)（39）
-- [实施顾问](#实施顾问)（14）
+- [项目经理/主管](#项目经理主管)（35）
+- [实施顾问](#实施顾问)（13）
 - [实施工程师](#实施工程师)（11）
-- [软件项目经理](#软件项目经理)（9）
+- [软件项目经理](#软件项目经理)（8）
 - [硬件项目经理](#硬件项目经理)（4）
 - [其他](#其他)（7）
 
@@ -96,10 +96,6 @@
 | 中冶天工集团 | 科研管理岗(009402) | 天津 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
 | 中冶天工集团 | 科研管理岗(009402) | 天津 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
 | 重庆红宇摩擦制品 | 项目管理员(J15573) | 重庆 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172691.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
-| 大众汽车投资 | Project Management (Campus) | 合肥 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161175.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
-| 绿源集团控股 | 项目经理(J11395) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161692.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
-| 湖北智慧光子技术 | 系统开发工程师 | 黄石 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160943.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
-| 中青博联整合营销顾问 | 活动项目助理-2027校招-贵阳 | 贵阳 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160324.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
 
 ## 实施顾问
 
@@ -118,7 +114,6 @@
 | 上海核工程研究设计院 | 建造-数字化岗(J10692) | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1168640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE) |
 | 上海核工程研究设计院 | 建造-数字化岗(J10692) | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1168586.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE) |
 | 北京其然科技 | ERP实施及维护 | 保定 | 2026-11-22 | — | [投递](https://jinliqiuzhi.com/jobs/1162593.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE) |
-| 湖北智慧光子技术 | 系统开发工程师 | 黄石 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160133.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE) |
 
 ## 实施工程师
 
@@ -148,7 +143,6 @@
 | 河南省视博电子 | 项目管理助理（官方ETC） | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188707.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E8%BD%AF%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86) |
 | 零跑汽车 | 校招-系统运营工程师（金华）(J18551) | 金华 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178947.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E8%BD%AF%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86) |
 | 中国旅游集团 | 数字化建设岗 | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172171.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E8%BD%AF%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86) |
-| 华曦达 | 27届-软件代表/项目经理（英语） | 深圳 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1159705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E8%BD%AF%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86) |
 
 ## 硬件项目经理
 
