@@ -1,7 +1,386 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218019,
+      "title": "海外数字工程师(J10617)",
+      "company": "澳柯玛",
+      "brand": "澳柯玛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://aucma.zhiye.com/campus/detail?jobAdId=f114cb10-191a-4860-9614-a7949f2df521",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电子信息类",
+        "电子科学与技术",
+        "计算机科学与技术",
+        "软件工程",
+        "管理科学与工程类",
+        "信息资源管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：硕士研究生专业（一级学科和专业学位类别）：电子科学与技术、计算机科学与技术、电子信息、信息与通信工程、控制科学与工程、软件工程、管理科学与工程、信息资源管理",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Spring 框架",
+        "Java",
+        "Python",
+        "JS",
+        "API 开发能力",
+        "JSON 数据解析与展示",
+        "系统界面设计开发",
+        "EXCEL、WORD、PPT等常用办公软件",
+        "大学英语CET-6及以上"
+      ],
+      "posted_at": "2026-12-21T08:59:58",
+      "first_seen_at": "2026-12-21T19:45:21.557017",
+      "last_seen_at": "2026-12-21T19:46:30.577332"
+    },
+    {
+      "id": 1218025,
+      "title": "AI应用工程师(J10628)",
+      "company": "澳柯玛",
+      "brand": "澳柯玛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://aucma.zhiye.com/campus/detail?jobAdId=64c23383-38d1-407b-9836-9dd8d3f37231",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "机械工程",
+        "电气类",
+        "电子信息类",
+        "自动化类",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "智能科学与技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：大学本科专业（专业类）：计算机类、电子信息类、自动化类、电气类、机械类\n硕士研究生专业（一级学科和专业学位类别）：计算机科学与技术、电子信息、控制科学与工程、智能科学与技术、软件工程、电气工程、机械工程、机械",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "企业数字化建设流程",
+        "制造企业业务流程",
+        "数字化系统的业务价值",
+        "大学英语CET-4及以上",
+        "EXCEL、WORD、PPT等常用办公软件"
+      ],
+      "posted_at": "2026-12-21T08:34:36",
+      "first_seen_at": "2026-12-21T19:45:21.557017",
+      "last_seen_at": "2026-12-21T19:46:45.462529"
+    },
+    {
+      "id": 1217865,
+      "title": "信息化工艺科研岗(J13509)",
+      "company": "中国五洲工程设计集团有限公司",
+      "brand": "中国五洲工程设计集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232409461967292555",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "机械工程",
+        "自动化",
+        "计算机类",
+        "软件工程",
+        "工业工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "国家一类重点院校硕士研究生及以上学历，需求专业：计算机、软件工程、工业工程、自动化、机械工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机、信息化、大数据、人工智能、系统集成等专业理论知识",
+        "主流架构设计",
+        "数据治理",
+        "系统开发",
+        "算法建模",
+        "国家及行业信息化建设、网络安全、数据合规相关标准规范",
+        "制造企业的产品设计、工艺、生产运维等专业背景知识",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-21T07:39:29",
+      "first_seen_at": "2026-12-21T19:27:43.213874",
+      "last_seen_at": "2026-12-21T19:30:37.635728"
+    },
+    {
+      "id": 1217866,
+      "title": "信息化科研岗(J14299)",
+      "company": "中国五洲工程设计集团有限公司",
+      "brand": "中国五洲工程设计集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232408770393675774",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "机械电子工程",
+        "自动化",
+        "计算机类",
+        "软件工程",
+        "信息安全",
+        "工业工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "需求专业：计算机、软件工程、工业工程、自动化、信息安全、机械电子工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机、信息化、大数据、人工智能、系统集成等专业理论知识",
+        "主流架构设计",
+        "数据治理",
+        "系统开发",
+        "算法建模",
+        "国家及行业信息化建设、网络安全、数据合规相关标准规范",
+        "制造企业的产线规划、系统集成、工艺、生产运维等专业背景知识",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-21T07:32:51",
+      "first_seen_at": "2026-12-21T19:27:43.213874",
+      "last_seen_at": "2026-12-21T19:30:38.603931"
+    },
+    {
+      "id": 1217801,
+      "title": "项目管理专员",
+      "company": "国药物流有限责任公司",
+      "brand": "国药物流",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232377115679393939",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "软件工程",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "计算机、人工智能、软件工程、数据科学与大数据技术相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 18000,
+      "skills": [
+        "LLM、AI Agent、RAG等前沿技术",
+        "各类AI生产力工具",
+        "项目文档编写",
+        "数据分析",
+        "方案规划"
+      ],
+      "posted_at": "2026-12-21T02:18:57",
+      "first_seen_at": "2026-12-21T19:25:26.327494",
+      "last_seen_at": "2026-12-21T19:26:31.153815"
+    },
+    {
+      "id": 1217718,
+      "title": "项目管理专员",
+      "company": "国药物流有限责任公司",
+      "brand": "国药物流",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232377115679393939",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "数据科学与大数据技术"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科以上学历，计算机、人工智能、软件工程、数据科学与大数据技术相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 18000,
+      "skills": [
+        "LLM、AI Agent、RAG等前沿技术",
+        "AI生产力工具",
+        "项目文档编写",
+        "数据分析",
+        "方案规划"
+      ],
+      "posted_at": "2026-12-21T02:18:57",
+      "first_seen_at": "2026-12-21T19:22:13.979718",
+      "last_seen_at": "2026-12-21T19:23:25.788731"
+    },
     {
       "id": 1215341,
       "title": "ERP实施顾问(001025)",
@@ -70,7 +449,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1215339,
@@ -134,7 +513,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1215335,
@@ -200,7 +579,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1215195,
@@ -268,7 +647,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1215193,
@@ -325,7 +704,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1213601,
@@ -384,7 +763,7 @@
       ],
       "posted_at": "2026-12-17T02:10:43",
       "first_seen_at": "2026-12-17T19:19:58.526257",
-      "last_seen_at": "2026-12-20T19:20:12.303644"
+      "last_seen_at": "2026-12-21T19:20:28.424455"
     },
     {
       "id": 1213155,
@@ -450,7 +829,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:05:37.239927",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1211030,
@@ -503,7 +882,64 @@
       "skills": [],
       "posted_at": "2026-12-16T05:16:14",
       "first_seen_at": "2026-12-16T19:01:15.525937",
-      "last_seen_at": "2026-12-20T19:01:15.075577"
+      "last_seen_at": "2026-12-21T19:01:20.983699"
+    },
+    {
+      "id": 1209274,
+      "title": "校招-四川省宜宾普拉斯包装材料有限公司-项目管理（智能制造）A000IM",
+      "company": "宜宾人才发展集团有限公司",
+      "brand": "宜宾人才发展集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231553822709843216",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-四川省宜宾普拉斯包装材料有限公司-项目管理（智能制造）A000IM",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "具有数字化、自动化或智能化项目建设相关经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流数字化系统的架构设计、系统集成、开发及实施流程",
+        "数字化项目的业务调研和解决方案编写",
+        "项目管理的专业知识",
+        "项目管理工具（如Teambition）的应用",
+        "项目管理能力",
+        "沟通协调能力",
+        "数字化项目的规划、设计和实施"
+      ],
+      "posted_at": "2026-12-15T10:00:00",
+      "first_seen_at": "2026-12-15T19:24:46.141030",
+      "last_seen_at": "2026-12-21T19:23:11.992759"
     },
     {
       "id": 1210549,
@@ -562,14 +998,14 @@
       ],
       "posted_at": "2026-12-15T06:25:11",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1209581,
       "title": "系统开发工程师（需求分析）（2027校招）",
       "company": "ICRD上海集成电路研发中心",
       "brand": "ICRD上海集成电路研发中心",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/on5F32oTgPo3iUyrJ29amJa.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ns7pr3yVKAA3dr9U71TtmPL.png",
       "company_tags": [
         "soe"
       ],
@@ -612,7 +1048,7 @@
       ],
       "posted_at": "2026-12-15T05:23:57",
       "first_seen_at": "2026-12-15T19:50:03.348822",
-      "last_seen_at": "2026-12-20T20:39:55.565169"
+      "last_seen_at": "2026-12-21T19:47:38.707363"
     },
     {
       "id": 1210936,
@@ -675,7 +1111,7 @@
       ],
       "posted_at": "2026-12-15T02:06:38",
       "first_seen_at": "2026-12-15T22:27:37.167262",
-      "last_seen_at": "2026-12-20T22:29:09.124839"
+      "last_seen_at": "2026-12-21T22:30:35.499526"
     },
     {
       "id": 1209687,
@@ -732,7 +1168,7 @@
       ],
       "posted_at": "2026-12-15T01:31:33",
       "first_seen_at": "2026-12-15T20:05:26.028227",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1206204,
@@ -790,7 +1226,7 @@
       ],
       "posted_at": "2026-12-14T07:14:00",
       "first_seen_at": "2026-12-14T19:01:55.158956",
-      "last_seen_at": "2026-12-20T19:02:06.688301"
+      "last_seen_at": "2026-12-21T19:02:28.207915"
     },
     {
       "id": 1206321,
@@ -848,7 +1284,7 @@
       ],
       "posted_at": "2026-12-14T05:08:45",
       "first_seen_at": "2026-12-14T19:07:33.827911",
-      "last_seen_at": "2026-12-20T19:07:20.464098"
+      "last_seen_at": "2026-12-21T19:07:01.178183"
     },
     {
       "id": 1206187,
@@ -894,7 +1330,7 @@
       ],
       "posted_at": "2026-12-14T03:56:00",
       "first_seen_at": "2026-12-14T19:00:59.616549",
-      "last_seen_at": "2026-12-20T19:01:01.203709"
+      "last_seen_at": "2026-12-21T19:01:07.172670"
     },
     {
       "id": 1206843,
@@ -952,7 +1388,7 @@
       ],
       "posted_at": "2026-12-14T02:16:45",
       "first_seen_at": "2026-12-14T19:24:58.694228",
-      "last_seen_at": "2026-12-20T19:22:38.886194"
+      "last_seen_at": "2026-12-21T19:23:03.512154"
     },
     {
       "id": 1207144,
@@ -1079,7 +1515,7 @@
       ],
       "posted_at": "2026-12-11T11:11:10",
       "first_seen_at": "2026-12-12T04:45:58.374849",
-      "last_seen_at": "2026-12-20T22:09:10.675316"
+      "last_seen_at": "2026-12-21T22:10:41.819499"
     },
     {
       "id": 1205846,
@@ -1136,7 +1572,7 @@
       ],
       "posted_at": "2026-12-11T11:08:24",
       "first_seen_at": "2026-12-12T04:45:58.374849",
-      "last_seen_at": "2026-12-20T22:09:10.675316"
+      "last_seen_at": "2026-12-21T22:10:41.819499"
     },
     {
       "id": 1205512,
@@ -1205,7 +1641,7 @@
       ],
       "posted_at": "2026-12-11T09:33:00",
       "first_seen_at": "2026-12-11T21:27:58.205440",
-      "last_seen_at": "2026-12-20T20:49:02.889038"
+      "last_seen_at": "2026-12-21T20:42:44.958005"
     },
     {
       "id": 1203795,
@@ -1266,7 +1702,7 @@
       ],
       "posted_at": "2026-12-11T01:57:38",
       "first_seen_at": "2026-12-11T17:42:57.532391",
-      "last_seen_at": "2026-12-20T20:50:23.793301"
+      "last_seen_at": "2026-12-21T20:52:22.211095"
     },
     {
       "id": 1204019,
@@ -1397,7 +1833,7 @@
       ],
       "posted_at": "2026-12-10T05:24:37",
       "first_seen_at": "2026-12-10T19:09:24.406395",
-      "last_seen_at": "2026-12-20T19:20:45.634558"
+      "last_seen_at": "2026-12-21T19:12:18.702878"
     },
     {
       "id": 1201831,
@@ -1450,7 +1886,7 @@
       ],
       "posted_at": "2026-12-10T02:38:49",
       "first_seen_at": "2026-12-10T19:18:14.813804",
-      "last_seen_at": "2026-12-20T19:21:53.395645"
+      "last_seen_at": "2026-12-21T19:20:29.354868"
     },
     {
       "id": 1201701,
@@ -1507,7 +1943,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:11:15.895307",
-      "last_seen_at": "2026-12-20T19:09:25.988132"
+      "last_seen_at": "2026-12-21T19:09:34.143326"
     },
     {
       "id": 1200588,
@@ -1559,7 +1995,7 @@
       "skills": [],
       "posted_at": "2026-12-09T04:06:58",
       "first_seen_at": "2026-12-09T20:46:31.071722",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1201148,
@@ -1615,7 +2051,7 @@
       ],
       "posted_at": "2026-12-09T03:41:48",
       "first_seen_at": "2026-12-09T21:29:13.567691",
-      "last_seen_at": "2026-12-20T22:34:39.142862"
+      "last_seen_at": "2026-12-21T20:43:47.225018"
     },
     {
       "id": 1199296,
@@ -1689,7 +2125,7 @@
       ],
       "posted_at": "2026-12-08T09:31:56",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-20T19:22:02.612508"
+      "last_seen_at": "2026-12-21T19:22:42.887766"
     },
     {
       "id": 1196794,
@@ -1750,7 +2186,7 @@
       ],
       "posted_at": "2026-12-08T08:12:38",
       "first_seen_at": "2026-12-08T19:23:10.989609",
-      "last_seen_at": "2026-12-20T21:36:33.977487"
+      "last_seen_at": "2026-12-21T20:13:47.771474"
     },
     {
       "id": 1200807,
@@ -1811,7 +2247,7 @@
       ],
       "posted_at": "2026-12-08T06:54:58",
       "first_seen_at": "2026-12-09T21:04:57.290131",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1199715,
@@ -1884,7 +2320,7 @@
       ],
       "posted_at": "2026-12-08T06:25:47",
       "first_seen_at": "2026-12-09T19:47:12.856151",
-      "last_seen_at": "2026-12-20T22:18:21.065162"
+      "last_seen_at": "2026-12-21T22:18:44.769867"
     },
     {
       "id": 1198142,
@@ -1932,7 +2368,7 @@
       "skills": [],
       "posted_at": "2026-12-08T04:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1197939,
@@ -2002,7 +2438,7 @@
       ],
       "posted_at": "2026-12-08T03:19:47",
       "first_seen_at": "2026-12-08T20:25:44.698953",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1196570,
@@ -2064,7 +2500,7 @@
       ],
       "posted_at": "2026-12-08T00:44:15",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-20T19:09:16.649628"
+      "last_seen_at": "2026-12-21T19:09:24.843278"
     },
     {
       "id": 1196567,
@@ -2126,7 +2562,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-20T19:09:16.649628"
+      "last_seen_at": "2026-12-21T19:09:24.843278"
     },
     {
       "id": 1194328,
@@ -2189,14 +2625,14 @@
       ],
       "posted_at": "2026-12-07T12:35:56",
       "first_seen_at": "2026-12-07T19:07:45.369349",
-      "last_seen_at": "2026-12-20T19:09:34.449466"
+      "last_seen_at": "2026-12-21T19:09:51.765298"
     },
     {
       "id": 1194292,
       "title": "FDE工程师",
       "company": "三一集团有限公司",
       "brand": "三一集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3w1kBC1XdTqm3hTQeR327hLH.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mHjfE4qMKlC32QilT4pjJdC.png",
       "company_tags": [
         "listed"
       ],
@@ -2246,7 +2682,7 @@
       ],
       "posted_at": "2026-12-07T07:12:31",
       "first_seen_at": "2026-12-07T19:04:57.453948",
-      "last_seen_at": "2026-12-20T22:00:32.128055"
+      "last_seen_at": "2026-12-21T22:00:54.421622"
     },
     {
       "id": 1195850,
@@ -2303,7 +2739,7 @@
       ],
       "posted_at": "2026-12-07T07:11:07",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1194795,
@@ -2352,7 +2788,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1194715,
@@ -2401,7 +2837,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:29:14.406699",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1192639,
@@ -2460,7 +2896,7 @@
       ],
       "posted_at": "2026-12-04T09:30:26",
       "first_seen_at": "2026-12-04T20:22:21.486703",
-      "last_seen_at": "2026-12-20T21:17:00.271044"
+      "last_seen_at": "2026-12-21T20:17:00.912833"
     },
     {
       "id": 1193429,
@@ -2509,7 +2945,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T21:24:58.997007",
-      "last_seen_at": "2026-12-20T19:57:17.667581"
+      "last_seen_at": "2026-12-21T20:37:09.866886"
     },
     {
       "id": 1191411,
@@ -2562,7 +2998,7 @@
       "skills": [],
       "posted_at": "2026-12-03T09:08:04",
       "first_seen_at": "2026-12-03T19:46:34.868230",
-      "last_seen_at": "2026-12-20T22:18:29.804298"
+      "last_seen_at": "2026-12-21T22:18:53.583019"
     },
     {
       "id": 1184264,
@@ -2632,7 +3068,7 @@
       ],
       "posted_at": "2026-12-03T03:12:16",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-20T19:07:24.589041"
+      "last_seen_at": "2026-12-21T19:07:04.890131"
     },
     {
       "id": 1185007,
@@ -2685,7 +3121,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-20T19:12:59.692892"
+      "last_seen_at": "2026-12-21T19:13:08.122422"
     },
     {
       "id": 1184189,
@@ -2737,7 +3173,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:06:09.315116",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1185974,
@@ -2796,7 +3232,7 @@
       ],
       "posted_at": "2026-12-01T10:05:09",
       "first_seen_at": "2026-12-03T16:33:18.139691",
-      "last_seen_at": "2026-12-20T19:22:02.612508"
+      "last_seen_at": "2026-12-21T19:22:42.887766"
     },
     {
       "id": 1186782,
@@ -2849,7 +3285,7 @@
       ],
       "posted_at": "2026-12-01T06:49:56",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1185968,
@@ -2908,7 +3344,7 @@
       ],
       "posted_at": "2026-12-01T01:45:47",
       "first_seen_at": "2026-12-03T16:33:18.139691",
-      "last_seen_at": "2026-12-20T19:22:02.612508"
+      "last_seen_at": "2026-12-21T19:22:42.887766"
     },
     {
       "id": 1187397,
@@ -2963,7 +3399,7 @@
       "skills": [],
       "posted_at": "2026-12-01T00:33:16",
       "first_seen_at": "2026-12-03T17:33:08.353471",
-      "last_seen_at": "2026-12-20T20:39:48.894696"
+      "last_seen_at": "2026-12-21T19:47:34.981381"
     },
     {
       "id": 1188707,
@@ -3020,14 +3456,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1180430,
       "title": "IT项目经理 - IT",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -3076,7 +3512,7 @@
       "skills": [],
       "posted_at": "2026-11-30T10:53:56.162000",
       "first_seen_at": "2026-11-30T19:00:18.141420",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1182837,
@@ -3141,7 +3577,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T21:15:01.542855",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1182328,
@@ -3205,7 +3641,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1179021,
@@ -3265,7 +3701,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1178947,
@@ -3324,7 +3760,7 @@
       ],
       "posted_at": "2026-11-27T15:36:09",
       "first_seen_at": "2026-11-27T22:02:16.004393",
-      "last_seen_at": "2026-12-20T21:38:22.010404"
+      "last_seen_at": "2026-12-21T21:44:23.193111"
     },
     {
       "id": 1180953,
@@ -3383,7 +3819,7 @@
       ],
       "posted_at": "2026-11-27T04:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1182847,
@@ -3452,7 +3888,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:15:12.701659",
-      "last_seen_at": "2026-12-20T19:07:24.589041"
+      "last_seen_at": "2026-12-21T19:07:04.890131"
     },
     {
       "id": 1176106,
@@ -3512,7 +3948,7 @@
       ],
       "posted_at": "2026-11-26T17:00:49",
       "first_seen_at": "2026-11-26T22:21:06.689971",
-      "last_seen_at": "2026-12-20T22:18:21.913874"
+      "last_seen_at": "2026-12-21T22:18:22.370623"
     },
     {
       "id": 1176336,
@@ -3567,7 +4003,7 @@
       ],
       "posted_at": "2026-11-26T16:26:03",
       "first_seen_at": "2026-11-26T23:11:50.128916",
-      "last_seen_at": "2026-12-20T20:52:34.931788"
+      "last_seen_at": "2026-12-21T20:54:36.585989"
     },
     {
       "id": 1176339,
@@ -3622,7 +4058,7 @@
       ],
       "posted_at": "2026-11-26T16:19:31",
       "first_seen_at": "2026-11-26T23:11:50.128916",
-      "last_seen_at": "2026-12-20T20:52:34.931788"
+      "last_seen_at": "2026-12-21T20:54:36.585989"
     },
     {
       "id": 1172125,
@@ -3677,7 +4113,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:31:36.822808",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1172124,
@@ -3732,7 +4168,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:31:36.822808",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1172123,
@@ -3787,7 +4223,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:31:36.822808",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1172108,
@@ -3842,7 +4278,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:30:45.202912",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1172107,
@@ -3897,7 +4333,7 @@
       "skills": [],
       "posted_at": "2026-11-26T12:00:00",
       "first_seen_at": "2026-11-25T20:30:45.202912",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1172578,
@@ -3954,7 +4390,7 @@
       ],
       "posted_at": "2026-11-25T15:08:30",
       "first_seen_at": "2026-11-25T21:04:46.713121",
-      "last_seen_at": "2026-12-20T19:12:59.692892"
+      "last_seen_at": "2026-12-21T19:13:08.122422"
     },
     {
       "id": 1172567,
@@ -4008,7 +4444,7 @@
       "skills": [],
       "posted_at": "2026-11-25T11:19:36",
       "first_seen_at": "2026-11-25T21:03:55.446837",
-      "last_seen_at": "2026-12-20T19:20:03.378818"
+      "last_seen_at": "2026-12-21T19:18:38.989277"
     },
     {
       "id": 1172553,
@@ -4062,7 +4498,7 @@
       "skills": [],
       "posted_at": "2026-11-25T11:19:36",
       "first_seen_at": "2026-11-25T21:01:25.415891",
-      "last_seen_at": "2026-12-20T19:10:46.880808"
+      "last_seen_at": "2026-12-21T19:28:57.762595"
     },
     {
       "id": 1172171,
@@ -4122,7 +4558,7 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1172691,
@@ -4181,7 +4617,7 @@
       ],
       "posted_at": "2026-11-25T10:37:04",
       "first_seen_at": "2026-11-25T21:21:02.786689",
-      "last_seen_at": "2026-12-20T19:07:20.464098"
+      "last_seen_at": "2026-12-21T19:07:01.178183"
     },
     {
       "id": 1168640,
@@ -4235,7 +4671,7 @@
       ],
       "posted_at": "2026-11-24T16:59:34",
       "first_seen_at": "2026-11-24T20:36:49.630865",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1168586,
@@ -4289,7 +4725,7 @@
       ],
       "posted_at": "2026-11-24T16:59:34",
       "first_seen_at": "2026-11-24T20:36:04.451065",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1168755,
@@ -4363,7 +4799,7 @@
       ],
       "posted_at": "2026-11-24T10:45:48.886000",
       "first_seen_at": "2026-11-24T20:52:11.107559",
-      "last_seen_at": "2026-12-20T19:33:37.019328"
+      "last_seen_at": "2026-12-21T19:36:24.029797"
     },
     {
       "id": 1165787,
@@ -4418,7 +4854,7 @@
       ],
       "posted_at": "2026-11-23T17:14:53",
       "first_seen_at": "2026-11-23T21:47:08.709362",
-      "last_seen_at": "2026-12-20T22:04:35.708759"
+      "last_seen_at": "2026-12-21T22:06:22.355599"
     },
     {
       "id": 1166147,
@@ -4480,58 +4916,7 @@
       ],
       "posted_at": "2026-11-23T09:37:30",
       "first_seen_at": "2026-11-23T22:10:51.404776",
-      "last_seen_at": "2026-12-20T20:50:23.793301"
-    },
-    {
-      "id": 1162593,
-      "title": "ERP实施及维护",
-      "company": "北京其然科技有限公司",
-      "brand": "北京其然科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/36fvT84brHTT22QhT0SYWc4.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228176700544912521",
-      "status": "open",
-      "cities": [
-        "保定"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "保定"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "项目管理",
-      "category_l3": "实施顾问",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "财务、计算机等ERP相关专业优先考虑",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "用友U9产品的实施过程"
-      ],
-      "posted_at": "2026-11-22T11:37:33",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:52:22.211095"
     }
   ]
 }
