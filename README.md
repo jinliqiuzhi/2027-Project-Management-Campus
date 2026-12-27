@@ -1,8 +1,8 @@
 # 2027 技术项目管理校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的技术项目管理方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **73** 个，每天自动更新。
+最近 30 天企业官网新发布的技术项目管理方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **69** 个，每天自动更新。
 
-最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>73</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&subcategory=%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86&from=github&intent=%E6%8A%80%E6%9C%AF%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_project-management_campus">锦鲤求职 · 技术项目管理校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>69</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&subcategory=%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86&from=github&intent=%E6%8A%80%E6%9C%AF%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_project-management_campus">锦鲤求职 · 技术项目管理校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&subcategory=%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86&from=github&intent=%E6%8A%80%E6%9C%AF%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_project-management_campus">
@@ -30,11 +30,11 @@
 
 ## 目录
 
-- [项目经理/主管](#项目经理主管)（32）
-- [软件项目经理](#软件项目经理)（11）
-- [实施顾问](#实施顾问)（11）
+- [项目经理/主管](#项目经理主管)（31）
+- [软件项目经理](#软件项目经理)（10）
 - [实施工程师](#实施工程师)（10）
-- [硬件项目经理](#硬件项目经理)（3）
+- [实施顾问](#实施顾问)（10）
+- [硬件项目经理](#硬件项目经理)（2）
 - [其他](#其他)（6）
 
 ## 项目经理/主管
@@ -72,7 +72,6 @@
 | **北京航天世景信息技术** | **[项目经理（智慧水利）](https://jinliqiuzhi.com/jobs/1185968.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1)** | 北京 | 2026-12-01 | — |
 | **字节跳动** | **[IT项目经理 - IT](https://jinliqiuzhi.com/jobs/1180430.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1)** | 北京 | 2026-11-30 | — |
 | **中电金信数字科技集团** | **[技术业务管培生（AI方向）](https://jinliqiuzhi.com/jobs/1182328.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1)** | 北京 | 2026-11-30 | — |
-| **太极计算机** | **[项目经理-2027校招岗位-南昌岗](https://jinliqiuzhi.com/jobs/1182847.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1)** | 南昌 | 2026-11-27 | — |
 
 ## 软件项目经理
 
@@ -88,23 +87,6 @@
 | **中国原子能科学研究院** | **[人工智能项目推进岗(J31710)](https://jinliqiuzhi.com/jobs/1200807.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E8%BD%AF%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-08 | — |
 | **联友科技** | **[校招-项目管理工程师（海外BU，英语方向）-广州](https://jinliqiuzhi.com/jobs/1191411.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E8%BD%AF%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86)** | 广州 | 2026-12-03 | — |
 | **河南省视博电子** | **[项目管理助理（官方ETC）](https://jinliqiuzhi.com/jobs/1188707.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E8%BD%AF%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86)** | 郑州 | 2026-12-01 | — |
-| **零跑汽车** | **[校招-系统运营工程师（金华）(J18551)](https://jinliqiuzhi.com/jobs/1178947.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E8%BD%AF%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86)** | 金华 | 2026-11-27 | — |
-
-## 实施顾问
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **中国一汽** | **[业务架构师（储备）【2027校园招聘】](https://jinliqiuzhi.com/jobs/1220394.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 长春 | 2026-12-22 | — |
-| **澳柯玛** | **[海外数字工程师(J10617)](https://jinliqiuzhi.com/jobs/1218019.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 青岛 | 2026-12-21 | — |
-| **中国五洲工程设计集团** | **[信息化工艺科研岗(J13509)](https://jinliqiuzhi.com/jobs/1217865.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-21 | — |
-| **中化学数智科技** | **[ERP实施顾问(001025)](https://jinliqiuzhi.com/jobs/1215341.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-18 | — |
-| ↳ | **[ERP实施顾问(001025)](https://jinliqiuzhi.com/jobs/1215335.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-18 | — |
-| ↳ | **[ERP实施顾问(001025)](https://jinliqiuzhi.com/jobs/1215195.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-18 | — |
-| **中国电建** | **[数字化工程师（新能源）(J10583)](https://jinliqiuzhi.com/jobs/1206843.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-14 | — |
-| **新中大** | **[产品支持工程师](https://jinliqiuzhi.com/jobs/1196794.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 杭州 | 2026-12-08 | — |
-| **三一集团** | **[FDE工程师](https://jinliqiuzhi.com/jobs/1194292.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-07 | — |
-| **中外运集装箱运输** | **[数智平台管理(J10293)](https://jinliqiuzhi.com/jobs/1195850.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 上海 | 2026-12-07 | — |
-| **陕西宝旭网络科技** | **[ERP实施顾问](https://jinliqiuzhi.com/jobs/1180953.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 西安 | 2026-11-27 | — |
 
 ## 实施工程师
 
@@ -121,13 +103,27 @@
 | ↳ | **[项目实施工程师（国内）](https://jinliqiuzhi.com/jobs/1196567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 烟台 | 2026-12-08 | — |
 | **金沙河** | **[软件实施](https://jinliqiuzhi.com/jobs/1187397.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 邢台 | 2026-12-01 | — |
 
+## 实施顾问
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **中国一汽** | **[业务架构师（储备）【2027校园招聘】](https://jinliqiuzhi.com/jobs/1220394.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 长春 | 2026-12-22 | — |
+| **澳柯玛** | **[海外数字工程师(J10617)](https://jinliqiuzhi.com/jobs/1218019.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 青岛 | 2026-12-21 | — |
+| **中国五洲工程设计集团** | **[信息化工艺科研岗(J13509)](https://jinliqiuzhi.com/jobs/1217865.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-21 | — |
+| **中化学数智科技** | **[ERP实施顾问(001025)](https://jinliqiuzhi.com/jobs/1215341.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-18 | — |
+| ↳ | **[ERP实施顾问(001025)](https://jinliqiuzhi.com/jobs/1215335.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-18 | — |
+| ↳ | **[ERP实施顾问(001025)](https://jinliqiuzhi.com/jobs/1215195.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-18 | — |
+| **中国电建** | **[数字化工程师（新能源）(J10583)](https://jinliqiuzhi.com/jobs/1206843.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-14 | — |
+| **新中大** | **[产品支持工程师](https://jinliqiuzhi.com/jobs/1196794.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 杭州 | 2026-12-08 | — |
+| **三一集团** | **[FDE工程师](https://jinliqiuzhi.com/jobs/1194292.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 北京 | 2026-12-07 | — |
+| **中外运集装箱运输** | **[数智平台管理(J10293)](https://jinliqiuzhi.com/jobs/1195850.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E5%AE%9E%E6%96%BD%E9%A1%BE%E9%97%AE)** | 上海 | 2026-12-07 | — |
+
 ## 硬件项目经理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **新能德** | **[27届秋招 技术项目管理工程师](https://jinliqiuzhi.com/jobs/1205845.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E7%A1%AC%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86)** | 东莞 | 2026-12-11 | — |
 | **超维无际** | **[2027校招-芯片项目管理专员](https://jinliqiuzhi.com/jobs/1192639.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E7%A1%AC%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-04 | — |
-| **北汽集团** | **[智驾系统工程师(J14515)](https://jinliqiuzhi.com/jobs/1179021.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_project-management_campus&utm_content=%E7%A1%AC%E4%BB%B6%E9%A1%B9%E7%9B%AE%E7%BB%8F%E7%90%86)** | 北京 | 2026-11-28 | — |
 
 ## 其他
 
