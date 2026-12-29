@@ -1,13 +1,236 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1228597,
+      "title": "技术开发岗",
+      "company": "际华军研（河北）装备科技有限公司",
+      "brand": "际华军研装备科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233420668346047055",
+      "status": "open",
+      "cities": [
+        "石家庄"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "石家庄"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "业务流程梳理",
+        "需求分析",
+        "数据分析",
+        "系统测试",
+        "信息化项目实施",
+        "二次开发",
+        "接口管理",
+        "数字化系统技术运维"
+      ],
+      "posted_at": "2026-12-28T07:05:29",
+      "first_seen_at": "2026-12-28T20:58:36.149212",
+      "last_seen_at": "2026-12-28T21:00:09.701150"
+    },
+    {
+      "id": 1227750,
+      "title": "技术开发岗",
+      "company": "际华军研（河北）装备科技有限公司",
+      "brand": "际华军研装备科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233420668346047055",
+      "status": "open",
+      "cities": [
+        "石家庄"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "石家庄"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "软件项目经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "业务流程梳理",
+        "需求分析",
+        "数据分析",
+        "系统测试",
+        "信息化项目实施",
+        "二次开发",
+        "接口管理",
+        "数字化系统技术运维"
+      ],
+      "posted_at": "2026-12-28T07:05:29",
+      "first_seen_at": "2026-12-28T19:31:20.903452",
+      "last_seen_at": "2026-12-28T19:32:09.206854"
+    },
+    {
+      "id": 1227373,
+      "title": "管培生（北京-AI 解决方案）",
+      "company": "华润双鹤",
+      "brand": "华润双鹤",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2pzI1J16yMv0m8tjt2m6VAJ.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://runjob.crc.com.cn#/RecruitDetail?id=2137353412184444931&websiteId=1920363825775591425&typeId=A02",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "数智化、信息化或人工智能应用专业，掌握大模型、智能体、知识库与检索增强等技术的基本原理与应用边界",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "具备人工智能应用方案设计与项目管理等相关经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大模型、智能体、知识库与检索增强等技术的基本原理与应用边界",
+        "人工智能应用方案设计",
+        "项目管理",
+        "沟通协调与表达能力",
+        "分析能力与思考能力",
+        "项目统筹与资源协调能力"
+      ],
+      "posted_at": "2026-12-27T16:00:00",
+      "first_seen_at": "2026-12-28T19:11:15.502735",
+      "last_seen_at": "2026-12-28T19:12:40.737622"
+    },
+    {
+      "id": 1227330,
+      "title": "科创数转部数字化转型工程师",
+      "company": "寰宇东方国际集装箱（宁波）有限公司",
+      "brand": "寰宇东方国际集装箱",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/rPeZW4cUC7D2CR8lm3vv90F.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233111758946965512",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，计算机类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "SQL",
+        "数据可视化报表"
+      ],
+      "posted_at": "2026-12-25T16:00:00",
+      "first_seen_at": "2026-12-28T19:07:52.856869",
+      "last_seen_at": "2026-12-28T19:09:14.834390"
+    },
     {
       "id": 1224710,
       "title": "项目工程师",
       "company": "中国家用电器研究院",
       "brand": "中国家用电器研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/129eXH1QdGpe1nhjDk4vYXCm.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=232810821292529918",
       "status": "open",
@@ -51,7 +274,7 @@
       ],
       "posted_at": "2026-12-24T02:07:42",
       "first_seen_at": "2026-12-24T20:56:23.349977",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1224812,
@@ -104,7 +327,7 @@
       "skills": [],
       "posted_at": "2026-12-23T22:16:17",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-27T21:02:33.015997"
+      "last_seen_at": "2026-12-28T21:02:24.738194"
     },
     {
       "id": 1223651,
@@ -161,7 +384,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:07:50.138509",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1222818,
@@ -215,7 +438,7 @@
       "skills": [],
       "posted_at": "2026-12-23T09:20:52",
       "first_seen_at": "2026-12-23T20:45:01.526230",
-      "last_seen_at": "2026-12-27T20:03:41.057196"
+      "last_seen_at": "2026-12-28T20:33:06.334037"
     },
     {
       "id": 1221982,
@@ -271,7 +494,7 @@
       "skills": [],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1221865,
@@ -327,7 +550,7 @@
       "skills": [],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1221989,
@@ -376,7 +599,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1221873,
@@ -425,7 +648,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1220221,
@@ -502,7 +725,7 @@
       ],
       "posted_at": "2026-12-22T06:41:54",
       "first_seen_at": "2026-12-22T19:36:05.031582",
-      "last_seen_at": "2026-12-27T19:12:09.767478"
+      "last_seen_at": "2026-12-28T19:46:08.765697"
     },
     {
       "id": 1220394,
@@ -587,7 +810,7 @@
       "title": "海外数字工程师(J10617)",
       "company": "澳柯玛",
       "brand": "澳柯玛",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fnbVM48sT5T2sBaqt1d9uZU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -647,14 +870,14 @@
       ],
       "posted_at": "2026-12-21T08:59:58",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-27T19:37:09.046413"
+      "last_seen_at": "2026-12-28T20:05:13.164560"
     },
     {
       "id": 1218025,
       "title": "AI应用工程师(J10628)",
       "company": "澳柯玛",
       "brand": "澳柯玛",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fnbVM48sT5T2sBaqt1d9uZU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -713,7 +936,7 @@
       ],
       "posted_at": "2026-12-21T08:34:36",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-27T19:37:09.046413"
+      "last_seen_at": "2026-12-28T20:05:13.164560"
     },
     {
       "id": 1217865,
@@ -777,7 +1000,7 @@
       ],
       "posted_at": "2026-12-21T07:39:29",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-27T19:29:11.565097"
+      "last_seen_at": "2026-12-28T19:29:32.070750"
     },
     {
       "id": 1217866,
@@ -842,7 +1065,7 @@
       ],
       "posted_at": "2026-12-21T07:32:51",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-27T19:29:11.565097"
+      "last_seen_at": "2026-12-28T19:29:32.070750"
     },
     {
       "id": 1217801,
@@ -900,7 +1123,7 @@
       ],
       "posted_at": "2026-12-21T02:18:57",
       "first_seen_at": "2026-12-21T19:25:26.327494",
-      "last_seen_at": "2026-12-27T19:27:16.962358"
+      "last_seen_at": "2026-12-28T19:27:27.601543"
     },
     {
       "id": 1217718,
@@ -959,7 +1182,7 @@
       ],
       "posted_at": "2026-12-21T02:18:57",
       "first_seen_at": "2026-12-21T19:22:13.979718",
-      "last_seen_at": "2026-12-27T19:24:01.698157"
+      "last_seen_at": "2026-12-28T19:24:19.746168"
     },
     {
       "id": 1215341,
@@ -1029,7 +1252,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1215339,
@@ -1093,7 +1316,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1215335,
@@ -1159,7 +1382,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1215195,
@@ -1227,7 +1450,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-27T19:08:47.818152"
+      "last_seen_at": "2026-12-28T19:09:01.566320"
     },
     {
       "id": 1215193,
@@ -1284,7 +1507,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-27T19:08:47.818152"
+      "last_seen_at": "2026-12-28T19:09:01.566320"
     },
     {
       "id": 1213601,
@@ -1343,14 +1566,14 @@
       ],
       "posted_at": "2026-12-17T02:10:43",
       "first_seen_at": "2026-12-17T19:19:58.526257",
-      "last_seen_at": "2026-12-27T19:22:48.857459"
+      "last_seen_at": "2026-12-28T19:22:24.461767"
     },
     {
       "id": 1211030,
       "title": "数智化管培生(J14558)",
       "company": "北京海纳川汽车部件股份有限公司",
       "brand": "北京海纳川汽车部件",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wDzTv1ODZYy4AW5uD1nEpX3.png",
       "company_tags": [
         "soe"
       ],
@@ -1396,7 +1619,7 @@
       "skills": [],
       "posted_at": "2026-12-16T05:16:14",
       "first_seen_at": "2026-12-16T19:01:15.525937",
-      "last_seen_at": "2026-12-27T19:01:17.835094"
+      "last_seen_at": "2026-12-28T19:01:22.570735"
     },
     {
       "id": 1209274,
@@ -1453,7 +1676,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1210549,
@@ -1512,7 +1735,7 @@
       ],
       "posted_at": "2026-12-15T06:25:11",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1209581,
@@ -1562,7 +1785,7 @@
       ],
       "posted_at": "2026-12-15T05:23:57",
       "first_seen_at": "2026-12-15T19:50:03.348822",
-      "last_seen_at": "2026-12-27T20:30:58.134969"
+      "last_seen_at": "2026-12-28T19:45:45.163548"
     },
     {
       "id": 1210936,
@@ -1625,14 +1848,14 @@
       ],
       "posted_at": "2026-12-15T02:06:38",
       "first_seen_at": "2026-12-15T22:27:37.167262",
-      "last_seen_at": "2026-12-27T22:29:16.729226"
+      "last_seen_at": "2026-12-28T22:28:35.706516"
     },
     {
       "id": 1209687,
       "title": "数智化管培生(J14558)",
       "company": "北京海纳川汽车部件股份有限公司",
       "brand": "北京海纳川汽车部件",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Jr0El3CSWmt2yMZO31BPDKY.png",
       "company_tags": [
         "soe",
         "listed"
@@ -1682,14 +1905,14 @@
       ],
       "posted_at": "2026-12-15T01:31:33",
       "first_seen_at": "2026-12-15T20:05:26.028227",
-      "last_seen_at": "2026-12-27T19:45:16.089811"
+      "last_seen_at": "2026-12-28T20:15:17.327634"
     },
     {
       "id": 1206204,
       "title": "项目管理专员",
       "company": "中国有研",
       "brand": "中国有研",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wdk2T8IsSk1gWu4c2wJGw.png",
       "company_tags": [
         "soe"
       ],
@@ -1740,7 +1963,7 @@
       ],
       "posted_at": "2026-12-14T07:14:00",
       "first_seen_at": "2026-12-14T19:01:55.158956",
-      "last_seen_at": "2026-12-27T19:02:16.094995"
+      "last_seen_at": "2026-12-28T19:02:33.243238"
     },
     {
       "id": 1206321,
@@ -1798,7 +2021,7 @@
       ],
       "posted_at": "2026-12-14T05:08:45",
       "first_seen_at": "2026-12-14T19:07:33.827911",
-      "last_seen_at": "2026-12-27T19:09:08.284201"
+      "last_seen_at": "2026-12-28T19:09:09.082203"
     },
     {
       "id": 1206187,
@@ -1844,7 +2067,7 @@
       ],
       "posted_at": "2026-12-14T03:56:00",
       "first_seen_at": "2026-12-14T19:00:59.616549",
-      "last_seen_at": "2026-12-27T19:01:03.430941"
+      "last_seen_at": "2026-12-28T19:01:08.243316"
     },
     {
       "id": 1206843,
@@ -1902,7 +2125,7 @@
       ],
       "posted_at": "2026-12-14T02:16:45",
       "first_seen_at": "2026-12-14T19:24:58.694228",
-      "last_seen_at": "2026-12-27T19:24:36.882445"
+      "last_seen_at": "2026-12-28T19:24:58.004506"
     },
     {
       "id": 1207144,
@@ -2029,7 +2252,7 @@
       ],
       "posted_at": "2026-12-11T11:11:10",
       "first_seen_at": "2026-12-12T04:45:58.374849",
-      "last_seen_at": "2026-12-27T22:11:01.497854"
+      "last_seen_at": "2026-12-28T22:14:41.692200"
     },
     {
       "id": 1205846,
@@ -2086,7 +2309,7 @@
       ],
       "posted_at": "2026-12-11T11:08:24",
       "first_seen_at": "2026-12-12T04:45:58.374849",
-      "last_seen_at": "2026-12-27T22:11:01.497854"
+      "last_seen_at": "2026-12-28T22:14:41.692200"
     },
     {
       "id": 1205512,
@@ -2155,7 +2378,7 @@
       ],
       "posted_at": "2026-12-11T09:33:00",
       "first_seen_at": "2026-12-11T21:27:58.205440",
-      "last_seen_at": "2026-12-27T19:21:36.228991"
+      "last_seen_at": "2026-12-28T21:18:24.807732"
     },
     {
       "id": 1203795,
@@ -2216,7 +2439,7 @@
       ],
       "posted_at": "2026-12-11T01:57:38",
       "first_seen_at": "2026-12-11T17:42:57.532391",
-      "last_seen_at": "2026-12-27T20:42:23.605631"
+      "last_seen_at": "2026-12-28T21:10:24.147275"
     },
     {
       "id": 1204019,
@@ -2278,78 +2501,6 @@
       "last_seen_at": "2026-12-14T19:34:59.881746"
     },
     {
-      "id": 1201696,
-      "title": "JMP-Strategic Project Manager（HC）",
-      "company": "博世中国",
-      "brand": "博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/142589#/job/1a044ae2-bc5b-4f8f-af82-1269a2979d6a",
-      "status": "open",
-      "cities": [
-        "上海",
-        "芜湖",
-        "无锡"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "安徽",
-          "city": "芜湖"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "无锡"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "项目管理",
-      "category_l3": "项目经理/主管",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 3,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生：在读研究生或研究生刚毕业，必须拥有涉及协调沟通的实习经历、学习能力强、善于表达和沟通，能够接受 2027 年 Q1 提前到岗实习；",
-      "major_requirement": "硕士学历，理工科优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "lt1",
-      "experience_requirement": "0–3 years of professional experience",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "core project management methodologies",
-        "engineering drawings and technical specifications",
-        "production, quality assurance, laboratory operations, and supply chain fundamentals",
-        "cross-functional coordination and communication",
-        "risk registers and action item tracking",
-        "structured thinking",
-        "strategic awareness",
-        "cross-cultural communication",
-        "collaboration across functions, regions, and cultures",
-        "English and Mandarin Chinese, both written and oral"
-      ],
-      "posted_at": "2026-12-10T05:24:37",
-      "first_seen_at": "2026-12-10T19:09:24.406395",
-      "last_seen_at": "2026-12-27T19:17:30.286255"
-    },
-    {
       "id": 1201831,
       "title": "2027届-项目管理工程师",
       "company": "深圳麦格米特电气股份有限公司",
@@ -2400,7 +2551,7 @@
       ],
       "posted_at": "2026-12-10T02:38:49",
       "first_seen_at": "2026-12-10T19:18:14.813804",
-      "last_seen_at": "2026-12-27T19:19:46.002769"
+      "last_seen_at": "2026-12-28T19:26:35.028121"
     },
     {
       "id": 1201701,
@@ -2457,7 +2608,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:11:15.895307",
-      "last_seen_at": "2026-12-27T19:11:29.670000"
+      "last_seen_at": "2026-12-28T19:11:33.413268"
     },
     {
       "id": 1200588,
@@ -2509,7 +2660,7 @@
       "skills": [],
       "posted_at": "2026-12-09T04:06:58",
       "first_seen_at": "2026-12-09T20:46:31.071722",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1201148,
@@ -2639,7 +2790,7 @@
       ],
       "posted_at": "2026-12-08T09:31:56",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-27T19:24:30.375227"
+      "last_seen_at": "2026-12-28T19:24:51.086418"
     },
     {
       "id": 1196794,
@@ -2700,7 +2851,7 @@
       ],
       "posted_at": "2026-12-08T08:12:38",
       "first_seen_at": "2026-12-08T19:23:10.989609",
-      "last_seen_at": "2026-12-27T21:35:18.512544"
+      "last_seen_at": "2026-12-28T20:14:39.152371"
     },
     {
       "id": 1200807,
@@ -2761,7 +2912,7 @@
       ],
       "posted_at": "2026-12-08T06:54:58",
       "first_seen_at": "2026-12-09T21:04:57.290131",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1199715,
@@ -2834,14 +2985,14 @@
       ],
       "posted_at": "2026-12-08T06:25:47",
       "first_seen_at": "2026-12-09T19:47:12.856151",
-      "last_seen_at": "2026-12-27T22:18:53.427542"
+      "last_seen_at": "2026-12-28T22:20:27.125327"
     },
     {
       "id": 1198142,
       "title": "产品研发助理工程师",
       "company": "广州储能集团有限公司",
       "brand": "广州储能集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1RVhsH2QjqkJ2YM54l11EpAL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1lkSWwCm8ci2eIbwa3RImIj.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230501357080019887",
       "status": "open",
@@ -2882,7 +3033,7 @@
       "skills": [],
       "posted_at": "2026-12-08T04:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1197939,
@@ -2952,14 +3103,14 @@
       ],
       "posted_at": "2026-12-08T03:19:47",
       "first_seen_at": "2026-12-08T20:25:44.698953",
-      "last_seen_at": "2026-12-27T20:25:17.818598"
+      "last_seen_at": "2026-12-28T20:23:17.894766"
     },
     {
       "id": 1196570,
       "title": "项目实施工程师(海外)",
       "company": "东方电子股份有限公司",
       "brand": "东方电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TIRa42rKlLb2SHMCn4lkFbn.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3014,14 +3165,14 @@
       ],
       "posted_at": "2026-12-08T00:44:15",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-27T19:11:20.194949"
+      "last_seen_at": "2026-12-28T19:11:23.910483"
     },
     {
       "id": 1196567,
       "title": "项目实施工程师（国内）",
       "company": "东方电子股份有限公司",
       "brand": "东方电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TIRa42rKlLb2SHMCn4lkFbn.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3076,7 +3227,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-27T19:11:20.194949"
+      "last_seen_at": "2026-12-28T19:11:23.910483"
     },
     {
       "id": 1194292,
@@ -3133,7 +3284,7 @@
       ],
       "posted_at": "2026-12-07T07:12:31",
       "first_seen_at": "2026-12-07T19:04:57.453948",
-      "last_seen_at": "2026-12-27T21:52:31.822279"
+      "last_seen_at": "2026-12-28T22:00:35.190077"
     },
     {
       "id": 1195850,
@@ -3190,7 +3341,7 @@
       ],
       "posted_at": "2026-12-07T07:11:07",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1194795,
@@ -3239,7 +3390,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1194715,
@@ -3288,14 +3439,14 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:29:14.406699",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1192639,
       "title": "2027校招-芯片项目管理专员",
       "company": "超维无际",
       "brand": "超维无际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1KHycl493yPc1uTXVT1iKpeC.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2fvjIeM3cWd3p2a1z2arO09.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/infiscale/144753#/job/d425dbca-0217-4a5a-8311-bca0a7811f8e",
       "status": "open",
@@ -3347,7 +3498,7 @@
       ],
       "posted_at": "2026-12-04T09:30:26",
       "first_seen_at": "2026-12-04T20:22:21.486703",
-      "last_seen_at": "2026-12-27T21:35:32.415656"
+      "last_seen_at": "2026-12-28T20:14:41.963220"
     },
     {
       "id": 1193429,
@@ -3396,7 +3547,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T21:24:58.997007",
-      "last_seen_at": "2026-12-27T20:47:01.117461"
+      "last_seen_at": "2026-12-28T20:44:44.656366"
     },
     {
       "id": 1191411,
@@ -3449,14 +3600,14 @@
       "skills": [],
       "posted_at": "2026-12-03T09:08:04",
       "first_seen_at": "2026-12-03T19:46:34.868230",
-      "last_seen_at": "2026-12-27T22:20:46.238400"
+      "last_seen_at": "2026-12-28T22:22:23.446870"
     },
     {
       "id": 1184264,
       "title": "方案论证与实施岗",
       "company": "中国电科发展战略研究中心",
       "brand": "中国电科发展战略研究中心",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ULTi01BQopv2C9nxX3pEMVz.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4netvL2DORrg1XX8EPXKRKr.png",
       "company_tags": [
         "soe"
       ],
@@ -3519,7 +3670,7 @@
       ],
       "posted_at": "2026-12-03T03:12:16",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-27T19:09:43.218513"
+      "last_seen_at": "2026-12-28T19:09:52.788039"
     },
     {
       "id": 1185007,
@@ -3572,7 +3723,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-27T19:15:05.769698"
+      "last_seen_at": "2026-12-28T19:15:06.306021"
     },
     {
       "id": 1184189,
@@ -3624,7 +3775,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:06:09.315116",
-      "last_seen_at": "2026-12-27T19:09:06.882441"
+      "last_seen_at": "2026-12-28T19:09:14.365257"
     },
     {
       "id": 1185974,
@@ -3683,7 +3834,7 @@
       ],
       "posted_at": "2026-12-01T10:05:09",
       "first_seen_at": "2026-12-03T16:33:18.139691",
-      "last_seen_at": "2026-12-27T19:24:30.375227"
+      "last_seen_at": "2026-12-28T19:24:51.086418"
     },
     {
       "id": 1186782,
@@ -3736,7 +3887,7 @@
       ],
       "posted_at": "2026-12-01T06:49:56",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1185968,
@@ -3795,14 +3946,14 @@
       ],
       "posted_at": "2026-12-01T01:45:47",
       "first_seen_at": "2026-12-03T16:33:18.139691",
-      "last_seen_at": "2026-12-27T19:24:30.375227"
+      "last_seen_at": "2026-12-28T19:24:51.086418"
     },
     {
       "id": 1187397,
       "title": "软件实施",
       "company": "金沙河",
       "brand": "金沙河",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UtPSa2snr2837O6YMR7eVZ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/EuBWIsgdmt2sKilA5t7oi.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/jinshahe/172069#/job/ff82554a-f072-4e52-babe-769d03e52cae",
       "status": "open",
@@ -3850,7 +4001,7 @@
       "skills": [],
       "posted_at": "2026-12-01T00:33:16",
       "first_seen_at": "2026-12-03T17:33:08.353471",
-      "last_seen_at": "2026-12-27T20:30:51.442806"
+      "last_seen_at": "2026-12-28T19:45:41.401242"
     },
     {
       "id": 1188707,
@@ -3907,7 +4058,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1180430,
@@ -3963,14 +4114,14 @@
       "skills": [],
       "posted_at": "2026-11-30T10:53:56.162000",
       "first_seen_at": "2026-11-30T19:00:18.141420",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1182837,
       "title": "技术业务管培生（AI方向）",
       "company": "中电金信数字科技集团股份有限公司",
       "brand": "中电金信数字科技集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/55acW42ERRc5JYnNY7uec.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2gprHj2OTUTB4EcpeR3aTX6c.png",
       "company_tags": [
         "soe"
       ],
@@ -4028,7 +4179,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T21:15:01.542855",
-      "last_seen_at": "2026-12-27T19:08:51.227795"
+      "last_seen_at": "2026-12-28T19:09:05.005356"
     },
     {
       "id": 1182328,
@@ -4092,7 +4243,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T20:38:49.374566",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     }
   ]
 }
