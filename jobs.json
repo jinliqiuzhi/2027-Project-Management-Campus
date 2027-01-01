@@ -1,7 +1,320 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
+    {
+      "id": 1233134,
+      "title": "项目管理",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233866772388776893",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "能源动力类",
+        "工程管理",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "大学本科及以上学历应届毕业生，能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先；",
+      "major_requirement": "大学本科及以上学历应届毕业生，能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先；（源站字段 major_cn=专业不限）",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场营销、产业开发、技术转移转化、知识产权管理等理论知识",
+        "文字撰写、策划组织、沟通交流等能力",
+        "经济、管理、法律等知识"
+      ],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:17:24.725084",
+      "last_seen_at": "2026-12-31T19:19:41.076830"
+    },
+    {
+      "id": 1233112,
+      "title": "项目管理",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233866772388776893",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "能源动力类",
+        "工程管理",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "大学本科及以上学历应届毕业生，能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先；",
+      "major_requirement": "能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场营销",
+        "产业开发",
+        "技术转移转化",
+        "知识产权管理",
+        "文字撰写",
+        "策划组织",
+        "沟通交流"
+      ],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:14:28.967768",
+      "last_seen_at": "2026-12-31T19:15:50.632632"
+    },
+    {
+      "id": 1233111,
+      "title": "项目管理",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233866772388776893",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "能源动力类",
+        "工程管理",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "大学本科及以上学历应届毕业生",
+      "major_requirement": "能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场营销",
+        "产业开发",
+        "技术转移转化",
+        "知识产权管理",
+        "文字撰写",
+        "策划组织",
+        "沟通交流"
+      ],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:14:19.133363",
+      "last_seen_at": "2026-12-31T19:15:50.770857"
+    },
+    {
+      "id": 1233110,
+      "title": "项目管理",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233866772388776893",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "能源动力类",
+        "工程管理",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "大学本科及以上学历应届毕业生，能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先；",
+      "major_requirement": "大学本科及以上学历应届毕业生，能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场营销",
+        "产业开发",
+        "技术转移转化",
+        "知识产权管理",
+        "文字撰写",
+        "策划组织",
+        "沟通交流",
+        "经济、管理、法律等知识"
+      ],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:14:08.625752",
+      "last_seen_at": "2026-12-31T19:15:42.552947"
+    },
+    {
+      "id": 1233075,
+      "title": "项目管理",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233866772388776893",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "项目经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "能源动力类",
+        "工程管理",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "大学本科及以上学历应届毕业生，能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先；",
+      "major_requirement": "能源、机械、经济、工商管理、市场营销、工程管理等相关专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场营销、产业开发、技术转移转化、知识产权管理等理论知识",
+        "文字撰写、策划组织、沟通交流等能力",
+        "经济、管理、法律等知识"
+      ],
+      "posted_at": "2026-12-30T16:00:00",
+      "first_seen_at": "2026-12-31T19:08:57.856414",
+      "last_seen_at": "2026-12-31T19:12:37.530537"
+    },
     {
       "id": 1232162,
       "title": "助理项目工程师",
@@ -54,7 +367,7 @@
       ],
       "posted_at": "2026-12-30T10:25:12",
       "first_seen_at": "2026-12-30T20:35:32.720267",
-      "last_seen_at": "2026-12-30T20:37:09.527843"
+      "last_seen_at": "2026-12-31T20:51:40.179957"
     },
     {
       "id": 1232121,
@@ -116,7 +429,7 @@
       ],
       "posted_at": "2026-12-29T16:00:00",
       "first_seen_at": "2026-12-30T20:28:49.628346",
-      "last_seen_at": "2026-12-30T20:30:18.457922"
+      "last_seen_at": "2026-12-31T20:39:15.824237"
     },
     {
       "id": 1232590,
@@ -180,7 +493,7 @@
       ],
       "posted_at": "2026-12-29T07:53:58",
       "first_seen_at": "2026-12-30T21:04:33.230334",
-      "last_seen_at": "2026-12-30T21:21:33.468057"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1230117,
@@ -244,7 +557,7 @@
       ],
       "posted_at": "2026-12-29T03:16:12",
       "first_seen_at": "2026-12-29T20:15:47.871147",
-      "last_seen_at": "2026-12-30T20:15:07.047276"
+      "last_seen_at": "2026-12-31T21:43:09.691971"
     },
     {
       "id": 1231626,
@@ -313,7 +626,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-30T19:30:57.576279",
-      "last_seen_at": "2026-12-30T19:32:43.781953"
+      "last_seen_at": "2026-12-31T19:35:18.971238"
     },
     {
       "id": 1231094,
@@ -390,7 +703,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-30T19:06:05.010855",
-      "last_seen_at": "2026-12-30T19:08:43.661132"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1230204,
@@ -450,7 +763,7 @@
       ],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T20:28:12.632641",
-      "last_seen_at": "2026-12-30T20:43:45.313172"
+      "last_seen_at": "2026-12-31T20:41:07.024946"
     },
     {
       "id": 1229647,
@@ -503,7 +816,7 @@
       "skills": [],
       "posted_at": "2026-12-28T16:00:00",
       "first_seen_at": "2026-12-29T19:27:24.639996",
-      "last_seen_at": "2026-12-30T19:25:25.546763"
+      "last_seen_at": "2026-12-31T19:29:16.038793"
     },
     {
       "id": 1228597,
@@ -557,7 +870,7 @@
       ],
       "posted_at": "2026-12-28T07:05:29",
       "first_seen_at": "2026-12-28T20:58:36.149212",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1227750,
@@ -613,7 +926,7 @@
       ],
       "posted_at": "2026-12-28T07:05:29",
       "first_seen_at": "2026-12-28T19:31:20.903452",
-      "last_seen_at": "2026-12-30T19:30:59.575404"
+      "last_seen_at": "2026-12-31T19:35:21.114618"
     },
     {
       "id": 1227373,
@@ -671,7 +984,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T19:11:15.502735",
-      "last_seen_at": "2026-12-30T19:13:34.657956"
+      "last_seen_at": "2026-12-31T19:15:52.158062"
     },
     {
       "id": 1226895,
@@ -741,7 +1054,7 @@
       ],
       "posted_at": "2026-12-26T07:50:10",
       "first_seen_at": "2026-12-26T19:10:37.479403",
-      "last_seen_at": "2026-12-30T19:17:18.396634"
+      "last_seen_at": "2026-12-31T19:34:53.296998"
     },
     {
       "id": 1227330,
@@ -796,7 +1109,7 @@
       ],
       "posted_at": "2026-12-25T16:00:00",
       "first_seen_at": "2026-12-28T19:07:52.856869",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1224710,
@@ -847,60 +1160,7 @@
       ],
       "posted_at": "2026-12-24T02:07:42",
       "first_seen_at": "2026-12-24T20:56:23.349977",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
-    },
-    {
-      "id": 1224812,
-      "title": "研发项目管理类",
-      "company": "中国重汽",
-      "brand": "中国重汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2t6VL214gJ2u3VtM2q3m8o1d.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://zhaopin.sinotruk.com:8009#/schoolRecruit/item/2135982876930473986",
-      "status": "open",
-      "cities": [
-        "济南"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "项目管理",
-      "category_l3": "项目经理/主管",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程",
-        "材料类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "车辆类、机械类、材料类等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-23T22:16:17",
-      "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-30T21:06:24.232827"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1223651,
@@ -957,7 +1217,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:07:50.138509",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1222818,
@@ -1011,7 +1271,7 @@
       "skills": [],
       "posted_at": "2026-12-23T09:20:52",
       "first_seen_at": "2026-12-23T20:45:01.526230",
-      "last_seen_at": "2026-12-30T20:02:46.625806"
+      "last_seen_at": "2026-12-31T20:07:33.235069"
     },
     {
       "id": 1221982,
@@ -1067,7 +1327,7 @@
       "skills": [],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1221865,
@@ -1123,7 +1383,7 @@
       "skills": [],
       "posted_at": "2026-12-23T06:15:41",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1221989,
@@ -1172,7 +1432,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1221873,
@@ -1221,7 +1481,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1220221,
@@ -1298,7 +1558,7 @@
       ],
       "posted_at": "2026-12-22T06:41:54",
       "first_seen_at": "2026-12-22T19:36:05.031582",
-      "last_seen_at": "2026-12-30T19:10:22.027007"
+      "last_seen_at": "2026-12-31T19:14:35.548669"
     },
     {
       "id": 1220394,
@@ -1376,7 +1636,7 @@
       ],
       "posted_at": "2026-12-22T06:27:25",
       "first_seen_at": "2026-12-22T19:46:05.012356",
-      "last_seen_at": "2026-12-30T20:02:24.551700"
+      "last_seen_at": "2026-12-31T20:00:43.249023"
     },
     {
       "id": 1218019,
@@ -1443,7 +1703,7 @@
       ],
       "posted_at": "2026-12-21T08:59:58",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-30T19:30:22.768169"
+      "last_seen_at": "2026-12-31T19:31:54.312524"
     },
     {
       "id": 1218025,
@@ -1509,7 +1769,7 @@
       ],
       "posted_at": "2026-12-21T08:34:36",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-30T19:30:22.768169"
+      "last_seen_at": "2026-12-31T19:31:54.312524"
     },
     {
       "id": 1217865,
@@ -1573,7 +1833,7 @@
       ],
       "posted_at": "2026-12-21T07:39:29",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-30T19:30:08.942206"
+      "last_seen_at": "2026-12-31T19:33:40.773438"
     },
     {
       "id": 1217866,
@@ -1638,7 +1898,7 @@
       ],
       "posted_at": "2026-12-21T07:32:51",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-30T19:30:08.942206"
+      "last_seen_at": "2026-12-31T19:33:40.773438"
     },
     {
       "id": 1217801,
@@ -1825,7 +2085,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1215339,
@@ -1889,7 +2149,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1215335,
@@ -1955,7 +2215,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T19:25:53.394574"
     },
     {
       "id": 1215195,
@@ -2023,7 +2283,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-30T19:07:05.655810"
+      "last_seen_at": "2026-12-31T19:09:33.237905"
     },
     {
       "id": 1215193,
@@ -2080,7 +2340,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-30T19:07:05.655810"
+      "last_seen_at": "2026-12-31T19:09:33.237905"
     },
     {
       "id": 1213601,
@@ -2139,7 +2399,7 @@
       ],
       "posted_at": "2026-12-17T02:10:43",
       "first_seen_at": "2026-12-17T19:19:58.526257",
-      "last_seen_at": "2026-12-30T19:22:31.208746"
+      "last_seen_at": "2026-12-31T19:26:45.100358"
     },
     {
       "id": 1211030,
@@ -2192,7 +2452,7 @@
       "skills": [],
       "posted_at": "2026-12-16T05:16:14",
       "first_seen_at": "2026-12-16T19:01:15.525937",
-      "last_seen_at": "2026-12-30T19:01:21.851549"
+      "last_seen_at": "2026-12-31T19:01:15.927924"
     },
     {
       "id": 1209274,
@@ -2249,7 +2509,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-30T19:25:09.965476"
+      "last_seen_at": "2026-12-31T19:29:03.977277"
     },
     {
       "id": 1210549,
@@ -2308,7 +2568,7 @@
       ],
       "posted_at": "2026-12-15T06:25:11",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1209581,
@@ -2358,7 +2618,7 @@
       ],
       "posted_at": "2026-12-15T05:23:57",
       "first_seen_at": "2026-12-15T19:50:03.348822",
-      "last_seen_at": "2026-12-30T19:47:24.120264"
+      "last_seen_at": "2026-12-31T20:57:24.512389"
     },
     {
       "id": 1210936,
@@ -2421,7 +2681,7 @@
       ],
       "posted_at": "2026-12-15T02:06:38",
       "first_seen_at": "2026-12-15T22:27:37.167262",
-      "last_seen_at": "2026-12-30T22:26:41.281073"
+      "last_seen_at": "2026-12-31T22:50:33.843147"
     },
     {
       "id": 1209687,
@@ -2478,7 +2738,7 @@
       ],
       "posted_at": "2026-12-15T01:31:33",
       "first_seen_at": "2026-12-15T20:05:26.028227",
-      "last_seen_at": "2026-12-30T19:41:30.103035"
+      "last_seen_at": "2026-12-31T19:47:41.166414"
     },
     {
       "id": 1206204,
@@ -2536,7 +2796,7 @@
       ],
       "posted_at": "2026-12-14T07:14:00",
       "first_seen_at": "2026-12-14T19:01:55.158956",
-      "last_seen_at": "2026-12-30T19:35:07.265717"
+      "last_seen_at": "2026-12-31T19:46:28.060433"
     },
     {
       "id": 1206321,
@@ -2594,7 +2854,7 @@
       ],
       "posted_at": "2026-12-14T05:08:45",
       "first_seen_at": "2026-12-14T19:07:33.827911",
-      "last_seen_at": "2026-12-30T19:07:25.848645"
+      "last_seen_at": "2026-12-31T19:09:05.775515"
     },
     {
       "id": 1206187,
@@ -2640,7 +2900,7 @@
       ],
       "posted_at": "2026-12-14T03:56:00",
       "first_seen_at": "2026-12-14T19:00:59.616549",
-      "last_seen_at": "2026-12-30T19:33:42.291543"
+      "last_seen_at": "2026-12-31T19:44:56.572149"
     },
     {
       "id": 1206843,
@@ -2698,7 +2958,7 @@
       ],
       "posted_at": "2026-12-14T02:16:45",
       "first_seen_at": "2026-12-14T19:24:58.694228",
-      "last_seen_at": "2026-12-30T19:24:49.184375"
+      "last_seen_at": "2026-12-31T19:28:49.419225"
     },
     {
       "id": 1207144,
@@ -2825,7 +3085,7 @@
       ],
       "posted_at": "2026-12-11T11:11:10",
       "first_seen_at": "2026-12-12T04:45:58.374849",
-      "last_seen_at": "2026-12-30T22:14:06.747445"
+      "last_seen_at": "2026-12-31T22:36:29.740024"
     },
     {
       "id": 1205846,
@@ -2882,7 +3142,7 @@
       ],
       "posted_at": "2026-12-11T11:08:24",
       "first_seen_at": "2026-12-12T04:45:58.374849",
-      "last_seen_at": "2026-12-30T22:14:06.747445"
+      "last_seen_at": "2026-12-31T22:36:29.740024"
     },
     {
       "id": 1205512,
@@ -2951,7 +3211,7 @@
       ],
       "posted_at": "2026-12-11T09:33:00",
       "first_seen_at": "2026-12-11T21:27:58.205440",
-      "last_seen_at": "2026-12-30T21:18:25.464871"
+      "last_seen_at": "2026-12-31T20:56:46.723257"
     },
     {
       "id": 1203795,
@@ -2965,19 +3225,13 @@
       "url": "https://gotion.zhiye.com/campus/detail?jobAdId=38130575-6d61-486d-8654-f0e0c2bbe80b",
       "status": "open",
       "cities": [
-        "合肥",
-        "上海"
+        "合肥"
       ],
       "locations": [
         {
           "country": "CN",
           "province": "安徽",
           "city": "合肥"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
         }
       ],
       "recruit_type": "campus",
@@ -3004,15 +3258,16 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "编制项目计划",
+        "独立编制项目计划",
         "跟踪管控进度",
         "识别风险",
         "跨部门沟通",
-        "冲突协调"
+        "冲突协调能力",
+        "推动任务落地"
       ],
       "posted_at": "2026-12-11T01:57:38",
       "first_seen_at": "2026-12-11T17:42:57.532391",
-      "last_seen_at": "2026-12-30T20:44:23.812121"
+      "last_seen_at": "2026-12-31T21:31:15.571440"
     },
     {
       "id": 1204019,
@@ -3085,13 +3340,19 @@
       "url": "https://megmeet.hotjob.cn/wt/Megmeet/web/index?brandCode=1&recruitType=1#postId=433102",
       "status": "open",
       "cities": [
-        "武汉"
+        "武汉",
+        "深圳"
       ],
       "locations": [
         {
           "country": "CN",
           "province": "湖北",
           "city": "武汉"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
         }
       ],
       "recruit_type": "campus",
@@ -3124,64 +3385,7 @@
       ],
       "posted_at": "2026-12-10T02:38:49",
       "first_seen_at": "2026-12-10T19:18:14.813804",
-      "last_seen_at": "2026-12-30T19:17:36.103229"
-    },
-    {
-      "id": 1201701,
-      "title": "项目管理",
-      "company": "中国东方电气集团有限公司",
-      "brand": "中国东方电气集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=204300884920763288",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "项目管理",
-      "category_l3": "项目经理/主管",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "电气工程及其自动化",
-        "工程管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科及以上学历，电气工程、新能源、工程管理等相关专业，具备扎实的专业基础知识",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件",
-        "Project等项目管理工具",
-        "文档编写能力"
-      ],
-      "posted_at": "2026-12-09T16:00:00",
-      "first_seen_at": "2026-12-10T19:11:15.895307",
-      "last_seen_at": "2026-12-30T19:10:35.850245"
+      "last_seen_at": "2026-12-31T21:33:22.864997"
     },
     {
       "id": 1200588,
@@ -3233,7 +3437,7 @@
       "skills": [],
       "posted_at": "2026-12-09T04:06:58",
       "first_seen_at": "2026-12-09T20:46:31.071722",
-      "last_seen_at": "2026-12-30T21:00:44.287565"
+      "last_seen_at": "2026-12-31T21:08:45.452517"
     },
     {
       "id": 1199296,
@@ -3307,7 +3511,7 @@
       ],
       "posted_at": "2026-12-08T09:31:56",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-30T19:24:42.558560"
+      "last_seen_at": "2026-12-31T19:28:38.179068"
     },
     {
       "id": 1196794,
@@ -3368,7 +3572,7 @@
       ],
       "posted_at": "2026-12-08T08:12:38",
       "first_seen_at": "2026-12-08T19:23:10.989609",
-      "last_seen_at": "2026-12-30T20:15:24.290349"
+      "last_seen_at": "2026-12-31T21:45:53.991841"
     },
     {
       "id": 1200807,
@@ -3429,7 +3633,7 @@
       ],
       "posted_at": "2026-12-08T06:54:58",
       "first_seen_at": "2026-12-09T21:04:57.290131",
-      "last_seen_at": "2026-12-30T20:04:48.867680"
+      "last_seen_at": "2026-12-31T20:09:55.871625"
     },
     {
       "id": 1199715,
@@ -3502,7 +3706,7 @@
       ],
       "posted_at": "2026-12-08T06:25:47",
       "first_seen_at": "2026-12-09T19:47:12.856151",
-      "last_seen_at": "2026-12-30T22:18:31.929214"
+      "last_seen_at": "2026-12-31T22:40:26.942411"
     },
     {
       "id": 1198142,
@@ -3550,7 +3754,7 @@
       "skills": [],
       "posted_at": "2026-12-08T04:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1197939,
@@ -3620,7 +3824,7 @@
       ],
       "posted_at": "2026-12-08T03:19:47",
       "first_seen_at": "2026-12-08T20:25:44.698953",
-      "last_seen_at": "2026-12-30T21:00:44.287565"
+      "last_seen_at": "2026-12-31T21:08:45.452517"
     },
     {
       "id": 1196570,
@@ -3682,7 +3886,7 @@
       ],
       "posted_at": "2026-12-08T00:44:15",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-30T19:09:56.502755"
+      "last_seen_at": "2026-12-31T19:13:12.636959"
     },
     {
       "id": 1196567,
@@ -3744,7 +3948,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:11:03.632615",
-      "last_seen_at": "2026-12-30T19:09:56.502755"
+      "last_seen_at": "2026-12-31T19:13:12.636959"
     },
     {
       "id": 1194292,
@@ -3801,7 +4005,7 @@
       ],
       "posted_at": "2026-12-07T07:12:31",
       "first_seen_at": "2026-12-07T19:04:57.453948",
-      "last_seen_at": "2026-12-30T21:50:34.346941"
+      "last_seen_at": "2026-12-31T22:14:37.915015"
     },
     {
       "id": 1195850,
@@ -3858,7 +4062,7 @@
       ],
       "posted_at": "2026-12-07T07:11:07",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1194795,
@@ -3907,7 +4111,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-30T19:26:59.996615"
+      "last_seen_at": "2026-12-31T19:31:32.628159"
     },
     {
       "id": 1194715,
@@ -3956,7 +4160,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:29:14.406699",
-      "last_seen_at": "2026-12-30T19:23:43.446517"
+      "last_seen_at": "2026-12-31T19:27:44.388935"
     },
     {
       "id": 1192639,
@@ -4015,7 +4219,7 @@
       ],
       "posted_at": "2026-12-04T09:30:26",
       "first_seen_at": "2026-12-04T20:22:21.486703",
-      "last_seen_at": "2026-12-30T20:15:27.096517"
+      "last_seen_at": "2026-12-31T21:46:08.406858"
     },
     {
       "id": 1193429,
@@ -4064,7 +4268,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T21:24:58.997007",
-      "last_seen_at": "2026-12-30T20:24:52.089666"
+      "last_seen_at": "2026-12-31T21:22:25.578381"
     },
     {
       "id": 1191411,
@@ -4117,7 +4321,7 @@
       "skills": [],
       "posted_at": "2026-12-03T09:08:04",
       "first_seen_at": "2026-12-03T19:46:34.868230",
-      "last_seen_at": "2026-12-30T22:20:29.180603"
+      "last_seen_at": "2026-12-31T22:42:48.273289"
     },
     {
       "id": 1184264,
@@ -4187,112 +4391,7 @@
       ],
       "posted_at": "2026-12-03T03:12:16",
       "first_seen_at": "2026-12-03T16:07:22.613991",
-      "last_seen_at": "2026-12-30T19:07:23.657181"
-    },
-    {
-      "id": 1185007,
-      "title": "项目管理工程师",
-      "company": "航天科技控股集团股份有限公司",
-      "brand": "航天科技控股集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sXYt53tPqe71RfaGL187U3W.ico",
-      "company_tags": [
-        "unicorn",
-        "listed",
-        "ai_startup"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229669175054831607",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "项目管理",
-      "category_l3": "项目经理/主管",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "经管、企业管理等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:00:00",
-      "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-30T19:15:06.359775"
-    },
-    {
-      "id": 1184189,
-      "title": "项目管理工程师",
-      "company": "航天科技控股集团股份有限公司",
-      "brand": "航天科技控股集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sXYt53tPqe71RfaGL187U3W.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229669175054831607",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "项目管理",
-      "category_l3": "项目经理/主管",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士、博士研究生学历，经管、企业管理等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:00:00",
-      "first_seen_at": "2026-12-03T16:06:09.315116",
-      "last_seen_at": "2026-12-30T19:07:31.142646"
+      "last_seen_at": "2026-12-31T19:09:55.944848"
     }
   ]
 }
